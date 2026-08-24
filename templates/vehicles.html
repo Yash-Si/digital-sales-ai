@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Vehicle Performance | Digital Sales AI
+    </title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            background: #06101f;
+
+            color: white;
+
+            min-height: 100vh;
+        }
+
+
+        /* ================= NAVBAR ================= */
+
+        .navbar {
+
+            height: 62px;
+
+            padding: 0 5%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            background: #050d1a;
+
+            border-bottom:
+                1px solid #172a41;
+        }
+
+
+        .logo {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            font-size: 21px;
+
+            font-weight: 800;
+        }
+
+
+        .logo-box {
+
+            width: 40px;
+
+            height: 40px;
+
+            border-radius: 12px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #13b8ff,
+                    #5665ff
+                );
+        }
+
+
+        .nav-links {
+
+            display: flex;
+
+            gap: 28px;
+        }
+
+
+        .nav-links a {
+
+            color: #9fb5d2;
+
+            text-decoration: none;
+
+            font-size: 14px;
+
+            font-weight: 600;
+        }
+
+
+        .nav-links a:hover {
+
+            color: #38cfff;
+        }
+
+
+        /* ================= HEADER ================= */
+
+        .header {
+
+            padding:
+                30px 5% 20px;
+        }
+
+
+        .tag {
+
+            color: #38cfff;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 1px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .header h1 {
+
+            font-size: 38px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .header p {
+
+            color: #8198b6;
+
+            font-size: 14px;
+        }
+
+
+        /* ================= BEST SELLER ================= */
+
+        .best {
+
+            margin:
+                0 5% 20px;
+
+            padding: 16px 20px;
+
+            border:
+                1px solid #1d4966;
+
+            border-radius: 14px;
+
+            background: #0b1a2d;
+
+            display: inline-block;
+
+            min-width: 260px;
+        }
+
+
+        .best-label {
+
+            color: #35e6a1;
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            margin-bottom: 6px;
+        }
+
+
+        .best-name {
+
+            font-size: 19px;
+
+            font-weight: 700;
+        }
+
+
+        .best-sales {
+
+            color: #7e96b5;
+
+            font-size: 12px;
+
+            margin-top: 4px;
+        }
+
+
+        /* ================= GRID ================= */
+
+        .vehicle-section {
+
+            padding:
+                0 5% 40px;
+        }
+
+
+        .vehicle-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(5, minmax(0, 1fr));
+
+            gap: 16px;
+        }
+
+
+        /* ================= CARD ================= */
+
+        .vehicle-card {
+
+            background: #0b1a2d;
+
+            border:
+                1px solid #1c344f;
+
+            border-radius: 17px;
+
+            overflow: hidden;
+
+            transition:
+                transform .2s,
+                border-color .2s;
+        }
+
+
+        .vehicle-card:hover {
+
+            transform:
+                translateY(-5px);
+
+            border-color:
+                #28b8f5;
+        }
+
+
+        .rank-one {
+
+            border-color:
+                #25d9a0;
+        }
+
+
+        /* ================= IMAGE ================= */
+
+        .image-box {
+
+            height: 145px;
+
+            background: #081322;
+
+            overflow: hidden;
+        }
+
+
+        .image-box img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            display: block;
+        }
+
+
+        /* ================= INFO ================= */
+
+        .info {
+
+            padding: 15px;
+        }
+
+
+        .category {
+
+            color: #38cfff;
+
+            font-size: 9px;
+
+            font-weight: 700;
+
+            margin-bottom: 8px;
+        }
+
+
+        .vehicle-name {
+
+            font-size: 17px;
+
+            font-weight: 700;
+
+            margin-bottom: 14px;
+        }
+
+
+        .sales-label {
+
+            color: #8199b8;
+
+            font-size: 10px;
+
+            letter-spacing: 1px;
+
+            margin-bottom: 3px;
+        }
+
+
+        .sales {
+
+            color: #35c8ff;
+
+            font-size: 30px;
+
+            font-weight: 800;
+        }
+
+
+        .units {
+
+            color: #8199b8;
+
+            font-size: 11px;
+
+            margin-top: 2px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .rank {
+
+            display: inline-block;
+
+            padding:
+                5px 10px;
+
+            border-radius: 15px;
+
+            background: #142d48;
+
+            color: #a8c0df;
+
+            font-size: 10px;
+
+            font-weight: 700;
+        }
+
+
+        .rank-one .rank {
+
+            color: #35e6a1;
+
+            background:
+                rgba(
+                    53,
+                    230,
+                    161,
+                    .12
+                );
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+
+            text-align: center;
+
+            padding: 18px;
+
+            border-top:
+                1px solid #172a41;
+
+            color: #607995;
+
+            font-size: 11px;
+        }
+
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:1200px) {
+
+            .vehicle-grid {
+
+                grid-template-columns:
+                    repeat(3, 1fr);
+            }
+        }
+
+
+        @media(max-width:750px) {
+
+            .navbar {
+
+                padding: 0 20px;
+            }
+
+
+            .nav-links {
+
+                gap: 12px;
+            }
+
+
+            .nav-links a {
+
+                font-size: 11px;
+            }
+
+
+            .header {
+
+                padding:
+                    25px 20px 15px;
+            }
+
+
+            .best {
+
+                margin-left: 20px;
+
+                margin-right: 20px;
+            }
+
+
+            .vehicle-section {
+
+                padding:
+                    0 20px 30px;
+            }
+
+
+            .vehicle-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+        }
+
+
+        @media(max-width:480px) {
+
+            .vehicle-grid {
+
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+
+    <div class="logo">
+
+        <div class="logo-box">
+            AI
+        </div>
+
+        DIGITAL SALES
+
+    </div>
+
+
+    <nav class="nav-links">
+
+        <a href="/">
+            Dashboard
+        </a>
+
+        <a href="/#analytics">
+            Analytics
+        </a>
+
+        <a href="/#prediction">
+            AI Prediction
+        </a>
+
+        <a href="/vehicles">
+            Vehicles
+        </a>
+
+    </nav>
+
+
+</header>
+
+
+
+<!-- ================= HEADER ================= -->
+
+<section class="header">
+
+    <div class="tag">
+        ✦ SMALL COMMERCIAL VEHICLE ANALYTICS
+    </div>
+
+    <h1>
+        Vehicle Performance
+    </h1>
+
+    <p>
+        All SCV vehicles ranked according to total sales.
+    </p>
+
+</section>
+
+
+
+<!-- ================= BEST SELLER ================= -->
+
+<div class="best">
+
+    <div class="best-label">
+        🏆 BEST SELLING SCV
+    </div>
+
+    <div class="best-name">
+        {{ best_vehicle }}
+    </div>
+
+    <div class="best-sales">
+        {{ best_sales }} Units Sold
+    </div>
+
+</div>
+
+
+
+<!-- ================= VEHICLES ================= -->
+
+<section class="vehicle-section">
+
+
+    <div class="vehicle-grid">
+
+
+        {% for vehicle in ranked_vehicles %}
+
+
+        <div
+            class="
+                vehicle-card
+                {% if vehicle.rank == 1 %}
+                    rank-one
+                {% endif %}
+            "
+        >
+
+
+            <!-- IMAGE -->
+
+            <div class="image-box">
+
+
+                {% if vehicle.name == "Tata Ace Gold" %}
+
+                    <img
+                        src="{{ url_for(
+                            'static',
+                            filename='vehicles/ace/ace.jpg'
+                        ) }}"
+                        alt="Tata Ace Gold"
+                    >
+
+
+                {% elif vehicle.name == "Tata Intra V10" %}
+
+                    <img
+                        src="{{ url_for(
+                            'static',
+                            filename='vehicles/intra_v10/intra_v10.jpg'
+                        ) }}"
+                        alt="Tata Intra V10"
+                    >
+
+
+                {% elif vehicle.name == "Tata Intra V30" %}
+
+                    <img
+                        src="{{ url_for(
+                            'static',
+                            filename='vehicles/intra_v30/intra_v30.jpg'
+                        ) }}"
+                        alt="Tata Intra V30"
+                    >
+
+
+                {% elif vehicle.name == "Tata Winger" %}
+
+                    <img
+                        src="{{ url_for(
+                            'static',
+                            filename='vehicles/winger/winger.jpg'
+                        ) }}"
+                        alt="Tata Winger"
+                    >
+
+
+                {% elif vehicle.name == "Tata Yodha" %}
+
+                    <img
+                        src="{{ url_for(
+                            'static',
+                            filename='vehicles/yodha/yodha.jpg'
+                        ) }}"
+                        alt="Tata Yodha"
+                    >
+
+                {% endif %}
+
+
+            </div>
+
+
+
+            <!-- INFORMATION -->
+
+            <div class="info">
+
+
+                <div class="category">
+                    SMALL COMMERCIAL VEHICLE
+                </div>
+
+
+                <div class="vehicle-name">
+                    {{ vehicle.name }}
+                </div>
+
+
+                <div class="sales-label">
+                    SALES
+                </div>
+
+
+                <div class="sales">
+                    {{ "{:,}".format(vehicle.sales) }}
+                </div>
+
+
+                <div class="units">
+                    Units Sold
+                </div>
+
+
+                <div class="rank">
+
+                    {% if vehicle.rank == 1 %}
+
+                        🏆 Rank #1
+
+                    {% else %}
+
+                        Rank #{{ vehicle.rank }}
+
+                    {% endif %}
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+        {% endfor %}
+
+
+    </div>
+
+
+</section>
+
+
+
+<footer>
+
+    Digital Sales AI •
+    Small Commercial Vehicle Analytics
+
+</footer>
+
+
+</body>
+
+</html>
