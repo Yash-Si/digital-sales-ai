@@ -1,354 +1,2592 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Digital Sales AI</title>
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:#06101f;color:white}
-.navbar{position:sticky;top:0;z-index:1000;height:74px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#050d1a;border-bottom:1px solid #16263b}
-.logo{display:flex;align-items:center;gap:14px;font-size:24px;font-weight:800;letter-spacing:1px}
-.logo-box{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:linear-gradient(135deg,#14b8ff,#5264ff);font-weight:900}
-.nav-links{display:flex;gap:30px}
-.nav-links a{color:#9fb1c9;text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:#38bdf8}
-.hero{min-height:560px;padding:75px 6%;display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;background:radial-gradient(circle at 80% 30%,rgba(35,91,255,.18),transparent 40%),radial-gradient(circle at 10% 30%,rgba(0,188,255,.12),transparent 35%),#06101f}
-.badge{display:inline-block;padding:9px 18px;border:1px solid #168dca;border-radius:30px;color:#38bdf8;font-size:13px;margin-bottom:22px}
-.hero h1{font-size:clamp(46px,6vw,78px);line-height:.98;letter-spacing:-3px;margin-bottom:25px}
-.gradient-text{background:linear-gradient(90deg,#38d4ff,#6572ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{max-width:760px;color:#9db0c9;font-size:17px;line-height:1.8}
-.hero-card,.analytics-card,.stat-card,.form-card,.result-card,.feature-card,.insight-card{border:1px solid #1c304a;border-radius:20px;background:#0b1a2d}
-.hero-card{padding:30px}
-.hero-card small{color:#7f9fc8}
-.hero-card h2{font-size:46px;margin:10px 0}
-.online{color:#35e6a1;margin-bottom:20px}
-.hero-list{list-style:none}
-.hero-list li{margin:11px 0}
-.hero-list a{color:#aac0df;text-decoration:none}
-.hero-list a:hover{color:#38bdf8}
-section{padding:65px 6%}
-.section-title{font-size:34px;margin-bottom:9px}
-.section-subtitle{color:#8098b8;margin-bottom:28px}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.stat-card{padding:24px}
-.stat-card span{color:#7891b2;font-size:13px}
-.stat-card h3{font-size:32px;margin-top:8px}
-.blue{color:#38bdf8}.green{color:#35e6a1}.purple{color:#9b8cff}.orange{color:#ffb86b}
-#analytics,#insights{background:#071322}
-.analytics-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.analytics-card{padding:24px;min-height:260px}
-.analytics-card h3{margin-bottom:18px}
-.bar-row{margin:18px 0}.bar-label{display:flex;justify-content:space-between;color:#a9bbd3;margin-bottom:7px}
-.bar{width:100%;height:9px;border-radius:10px;background:#152941;overflow:hidden}
-.bar span{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,#16b9ff,#5264ff)}
-.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.feature-card{padding:22px}
-.feature-card h3{margin-bottom:16px}
-.chart-wrap{height:320px}
-.table-wrap{overflow:auto}
-table{width:100%;border-collapse:collapse}
-th,td{padding:11px 10px;text-align:left;border-bottom:1px solid #20344d;font-size:13px}
-th{color:#6fcfff}
-td{color:#c5d3e5}
-.rank-badge{display:inline-block;padding:4px 8px;border-radius:12px;background:#142d48}
-.segment-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.segment{padding:16px;border-radius:14px;background:#071525;border:1px solid #1d334e}
-.segment strong{display:block;font-size:25px;margin-top:6px}
-.insights-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.insight-card{padding:20px}
-.insight-card b{color:#38bdf8;display:block;margin-bottom:8px}
-#vehicles{background:#06101f}
-.vehicle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.vehicle-card{overflow:hidden;border:1px solid #1d334e;border-radius:20px;background:#0b1a2d}
-.vehicle-photo{height:190px;overflow:hidden;background:#081322}
-.vehicle-photo img{width:100%;height:100%;object-fit:cover}
-.vehicle-info{padding:19px}.vehicle-info h3{margin-bottom:6px}.vehicle-info p{color:#7891b2;font-size:13px}
-.prediction-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}
-.form-card,.result-card{padding:26px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.field{display:flex;flex-direction:column;gap:7px}
-label{color:#aac0df;font-size:13px}
-input,select{width:100%;padding:13px 14px;border:1px solid #29415e;border-radius:11px;background:#071525;color:white;outline:none;font-size:14px}
-input:focus,select:focus{border-color:#2bbcff}
-.predict-button{width:100%;margin-top:20px;padding:15px;border:none;border-radius:12px;background:linear-gradient(90deg,#168df5,#5365ff);color:white;font-size:16px;font-weight:700;cursor:pointer}
-.result-card{min-height:400px}.priority{display:inline-block;padding:7px 13px;border-radius:20px;background:rgba(35,230,161,.12);color:#35e6a1;font-size:12px;font-weight:700}
-.result-number{margin-top:18px;font-size:55px;font-weight:800}.result-label{color:#8199b8}.result-divider{height:1px;background:#20344d;margin:22px 0}
-.result-row{display:flex;justify-content:space-between;gap:20px}.result-row span{display:block;color:#7891b2;font-size:12px;margin-bottom:5px}.result-row strong{font-size:18px}
-.recommend-box{margin-top:20px;padding:16px;border:1px solid #1d4966;border-radius:14px;background:#081a2c}
-.recommend-box .title{font-size:11px;color:#38bdf8;font-weight:700}.recommend-box h3{margin:7px 0}.recommend-box p{color:#9db0c9;font-size:13px;line-height:1.5}
-footer{padding:30px 6%;text-align:center;color:#6e85a2;border-top:1px solid #172a41;background:#050d18}
-@media(max-width:1000px){.hero,.prediction-layout{grid-template-columns:1fr}.stats-grid{grid-template-columns:repeat(2,1fr)}.vehicle-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:700px){.navbar{padding:0 20px}.nav-links{gap:10px}.nav-links a{font-size:11px}section{padding:50px 20px}.hero{padding:55px 20px}.stats-grid,.analytics-grid,.vehicle-grid,.form-grid,.feature-grid,.insights-grid{grid-template-columns:1fr}.segment-grid{grid-template-columns:1fr}}
-</style>
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Sales AI</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #f7fbff 0%,
+                    #eef7fc 50%,
+                    #e5f3fb 100%
+                );
+
+            color: #183b63;
+        }
+
+
+        /* =========================================
+           NAVBAR
+        ========================================== */
+
+        .navbar {
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            height: 74px;
+
+            padding: 0 6%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            background:
+                rgba(
+                    255,
+                    255,
+                    255,
+                    0.97
+                );
+
+            border-bottom:
+                1px solid #d8e9f4;
+
+            box-shadow:
+                0 3px 15px
+                rgba(
+                    24,
+                    59,
+                    99,
+                    0.07
+                );
+        }
+
+
+        .logo {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 14px;
+
+            font-size: 24px;
+
+            font-weight: 800;
+
+            letter-spacing: 1px;
+
+            color: #183b63;
+        }
+
+
+        .logo-box {
+
+            width: 42px;
+
+            height: 42px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 13px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #159bd7,
+                    #376fbd
+                );
+
+            color: white;
+
+            font-weight: 900;
+
+            box-shadow:
+                0 5px 12px
+                rgba(
+                    23,
+                    105,
+                    170,
+                    0.20
+                );
+        }
+
+
+        .nav-links {
+
+            display: flex;
+
+            gap: 30px;
+        }
+
+
+        .nav-links a {
+
+            color: #54718f;
+
+            text-decoration: none;
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            transition: 0.2s;
+        }
+
+
+        .nav-links a:hover {
+
+            color: #1769aa;
+        }
+
+
+        /* =========================================
+           HERO
+        ========================================== */
+
+        .hero {
+
+            min-height: 560px;
+
+            padding: 75px 6%;
+
+            display: grid;
+
+            grid-template-columns:
+                1.25fr .75fr;
+
+            gap: 50px;
+
+            align-items: center;
+
+            background:
+
+                radial-gradient(
+                    circle at 80% 30%,
+                    rgba(
+                        23,
+                        105,
+                        170,
+                        0.10
+                    ),
+                    transparent 40%
+                ),
+
+                radial-gradient(
+                    circle at 10% 30%,
+                    rgba(
+                        50,
+                        180,
+                        225,
+                        0.10
+                    ),
+                    transparent 35%
+                ),
+
+                #f4faff;
+        }
+
+
+        .badge {
+
+            display: inline-block;
+
+            padding: 9px 18px;
+
+            border:
+                1px solid #72c5e8;
+
+            border-radius: 30px;
+
+            color: #1769aa;
+
+            background:
+                #edf8fd;
+
+            font-size: 13px;
+
+            margin-bottom: 22px;
+
+            font-weight: 700;
+        }
+
+
+        .hero h1 {
+
+            font-size:
+                clamp(
+                    46px,
+                    6vw,
+                    78px
+                );
+
+            line-height: .98;
+
+            letter-spacing: -3px;
+
+            margin-bottom: 25px;
+
+            color: #183b63;
+        }
+
+
+        .gradient-text {
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #138fca,
+                    #386bb5
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color:
+                transparent;
+        }
+
+
+        .hero p {
+
+            max-width: 760px;
+
+            color: #5f7894;
+
+            font-size: 17px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =========================================
+           CARDS
+        ========================================== */
+
+        .hero-card,
+        .analytics-card,
+        .stat-card,
+        .form-card,
+        .result-card,
+        .feature-card,
+        .insight-card {
+
+            border:
+                1px solid #d5e7f2;
+
+            border-radius: 20px;
+
+            background: #ffffff;
+
+            box-shadow:
+                0 7px 25px
+                rgba(
+                    24,
+                    59,
+                    99,
+                    0.07
+                );
+        }
+
+
+        .hero-card {
+
+            padding: 30px;
+        }
+
+
+        .hero-card small {
+
+            color: #6685a4;
+
+            font-weight: 700;
+        }
+
+
+        .hero-card h2 {
+
+            font-size: 46px;
+
+            margin: 10px 0;
+
+            color: #1769aa;
+        }
+
+
+        .online {
+
+            color: #159b69;
+
+            margin-bottom: 20px;
+
+            font-weight: 600;
+        }
+
+
+        .hero-list {
+
+            list-style: none;
+        }
+
+
+        .hero-list li {
+
+            margin: 11px 0;
+        }
+
+
+        .hero-list a {
+
+            color: #52718f;
+
+            text-decoration: none;
+        }
+
+
+        .hero-list a:hover {
+
+            color: #1769aa;
+        }
+
+
+        /* =========================================
+           SECTIONS
+        ========================================== */
+
+        section {
+
+            padding: 65px 6%;
+        }
+
+
+        .section-title {
+
+            font-size: 34px;
+
+            margin-bottom: 9px;
+
+            color: #183b63;
+        }
+
+
+        .section-subtitle {
+
+            color: #6a829c;
+
+            margin-bottom: 28px;
+        }
+
+
+        /* =========================================
+           STATISTICS
+        ========================================== */
+
+        .stats-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 18px;
+        }
+
+
+        .stat-card {
+
+            padding: 24px;
+        }
+
+
+        .stat-card span {
+
+            color: #6b87a3;
+
+            font-size: 13px;
+        }
+
+
+        .stat-card h3 {
+
+            font-size: 32px;
+
+            margin-top: 8px;
+        }
+
+
+        .blue {
+
+            color: #1689c5;
+        }
+
+
+        .green {
+
+            color: #159b69;
+        }
+
+
+        .purple {
+
+            color: #6f62c7;
+        }
+
+
+        .orange {
+
+            color: #d98a27;
+        }
+
+
+        /* =========================================
+           ANALYTICS
+        ========================================== */
+
+        #analytics {
+
+            background:
+                #edf7fc;
+        }
+
+
+        .analytics-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 20px;
+        }
+
+
+        .analytics-card {
+
+            padding: 24px;
+
+            min-height: 260px;
+        }
+
+
+        .analytics-card h3 {
+
+            margin-bottom: 18px;
+
+            color: #183b63;
+        }
+
+
+        .bar-row {
+
+            margin: 18px 0;
+        }
+
+
+        .bar-label {
+
+            display: flex;
+
+            justify-content:
+                space-between;
+
+            color: #597693;
+
+            margin-bottom: 7px;
+        }
+
+
+        .bar {
+
+            width: 100%;
+
+            height: 9px;
+
+            border-radius: 10px;
+
+            background:
+                #dbeaf3;
+
+            overflow: hidden;
+        }
+
+
+        .bar span {
+
+            display: block;
+
+            height: 100%;
+
+            border-radius: 10px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #169ed3,
+                    #386bb5
+                );
+        }
+
+
+        /* =========================================
+           FEATURES
+        ========================================== */
+
+        .feature-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 20px;
+        }
+
+
+        .feature-card {
+
+            padding: 22px;
+        }
+
+
+        .feature-card h3 {
+
+            margin-bottom: 16px;
+
+            color: #183b63;
+        }
+
+
+        .chart-wrap {
+
+            height: 320px;
+        }
+
+
+        /* =========================================
+           TABLE
+        ========================================== */
+
+        .table-wrap {
+
+            overflow: auto;
+        }
+
+
+        table {
+
+            width: 100%;
+
+            border-collapse:
+                collapse;
+        }
+
+
+        th,
+        td {
+
+            padding:
+                11px 10px;
+
+            text-align: left;
+
+            border-bottom:
+                1px solid #e1edf4;
+
+            font-size: 13px;
+        }
+
+
+        th {
+
+            color: #1769aa;
+        }
+
+
+        td {
+
+            color: #526f8c;
+        }
+
+
+        .rank-badge {
+
+            display: inline-block;
+
+            padding:
+                4px 8px;
+
+            border-radius: 12px;
+
+            background:
+                #e7f4fb;
+
+            color: #1769aa;
+
+            font-weight: 700;
+        }
+
+
+        /* =========================================
+           CUSTOMER SEGMENTS
+        ========================================== */
+
+        .segment-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 12px;
+        }
+
+
+        .segment {
+
+            padding: 16px;
+
+            border-radius: 14px;
+
+            background:
+                #ffffff;
+
+            border:
+                1px solid #d6e7f1;
+
+            box-shadow:
+                0 4px 15px
+                rgba(
+                    24,
+                    59,
+                    99,
+                    0.05
+                );
+        }
+
+
+        .segment strong {
+
+            display: block;
+
+            font-size: 25px;
+
+            margin-top: 6px;
+
+            color: #1769aa;
+        }
+
+
+        .segment small {
+
+            color: #6e87a0;
+        }
+
+
+        /* =========================================
+           VEHICLES
+        ========================================== */
+
+        #vehicles {
+
+            background:
+                #f4faff;
+        }
+
+
+        .vehicle-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 20px;
+        }
+
+
+        .vehicle-card {
+
+            overflow: hidden;
+
+            border:
+                1px solid #d6e7f1;
+
+            border-radius: 20px;
+
+            background: #ffffff;
+
+            box-shadow:
+                0 7px 22px
+                rgba(
+                    24,
+                    59,
+                    99,
+                    0.07
+                );
+
+            transition:
+                transform 0.2s,
+                box-shadow 0.2s;
+        }
+
+
+        .vehicle-card:hover {
+
+            transform:
+                translateY(-4px);
+
+            box-shadow:
+                0 12px 28px
+                rgba(
+                    24,
+                    59,
+                    99,
+                    0.12
+                );
+        }
+
+
+        .vehicle-photo {
+
+            height: 190px;
+
+            overflow: hidden;
+
+            background:
+                #edf6fb;
+        }
+
+
+        .vehicle-photo img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+        }
+
+
+        .vehicle-info {
+
+            padding: 19px;
+        }
+
+
+        .vehicle-info h3 {
+
+            margin-bottom: 6px;
+
+            color: #183b63;
+        }
+
+
+        .vehicle-info p {
+
+            color: #6b87a3;
+
+            font-size: 13px;
+        }
+
+
+        /* =========================================
+           INSIGHTS
+        ========================================== */
+
+        #insights {
+
+            background:
+                #edf7fc;
+        }
+
+
+        .insights-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 14px;
+        }
+
+
+        .insight-card {
+
+            padding: 20px;
+
+            color: #526f8c;
+
+            line-height: 1.6;
+        }
+
+
+        .insight-card b {
+
+            color: #1689c5;
+
+            display: block;
+
+            margin-bottom: 8px;
+        }
+
+
+        /* =========================================
+           PREDICTION
+        ========================================== */
+
+        .prediction-layout {
+
+            display: grid;
+
+            grid-template-columns:
+                1.15fr .85fr;
+
+            gap: 22px;
+
+            align-items: start;
+        }
+
+
+        .form-card,
+        .result-card {
+
+            padding: 26px;
+        }
+
+
+        .form-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 16px;
+        }
+
+
+        .field {
+
+            display: flex;
+
+            flex-direction:
+                column;
+
+            gap: 7px;
+        }
+
+
+        label {
+
+            color: #5b7692;
+
+            font-size: 13px;
+
+            font-weight: 600;
+        }
+
+
+        input,
+        select {
+
+            width: 100%;
+
+            padding:
+                13px 14px;
+
+            border:
+                1px solid #cddfea;
+
+            border-radius: 11px;
+
+            background:
+                #f9fcfe;
+
+            color: #183b63;
+
+            outline: none;
+
+            font-size: 14px;
+        }
+
+
+        input:focus,
+        select:focus {
+
+            border-color:
+                #209dd2;
+
+            box-shadow:
+                0 0 0 3px
+                rgba(
+                    32,
+                    157,
+                    210,
+                    0.10
+                );
+        }
+
+
+        .predict-button {
+
+            width: 100%;
+
+            margin-top: 20px;
+
+            padding: 15px;
+
+            border: none;
+
+            border-radius: 12px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #168fd0,
+                    #386bb5
+                );
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 6px 15px
+                rgba(
+                    23,
+                    105,
+                    170,
+                    0.18
+                );
+        }
+
+
+        .predict-button:hover {
+
+            opacity: 0.92;
+        }
+
+
+        /* =========================================
+           RESULT
+        ========================================== */
+
+        .result-card {
+
+            min-height: 400px;
+        }
+
+
+        .priority {
+
+            display: inline-block;
+
+            padding:
+                7px 13px;
+
+            border-radius: 20px;
+
+            background:
+                #e5f8f0;
+
+            color:
+                #159b69;
+
+            font-size: 12px;
+
+            font-weight: 700;
+        }
+
+
+        .result-number {
+
+            margin-top: 18px;
+
+            font-size: 55px;
+
+            font-weight: 800;
+
+            color: #1769aa;
+        }
+
+
+        .result-label {
+
+            color: #6c86a0;
+        }
+
+
+        .result-divider {
+
+            height: 1px;
+
+            background:
+                #dbe8f0;
+
+            margin:
+                22px 0;
+        }
+
+
+        .result-row {
+
+            display: flex;
+
+            justify-content:
+                space-between;
+
+            gap: 20px;
+        }
+
+
+        .result-row span {
+
+            display: block;
+
+            color: #7189a1;
+
+            font-size: 12px;
+
+            margin-bottom: 5px;
+        }
+
+
+        .result-row strong {
+
+            font-size: 18px;
+
+            color: #183b63;
+        }
+
+
+        .recommend-box {
+
+            margin-top: 20px;
+
+            padding: 16px;
+
+            border:
+                1px solid #cfe5f1;
+
+            border-radius: 14px;
+
+            background:
+                #f2faff;
+        }
+
+
+        .recommend-box .title {
+
+            font-size: 11px;
+
+            color: #1689c5;
+
+            font-weight: 700;
+        }
+
+
+        .recommend-box h3 {
+
+            margin: 7px 0;
+
+            color: #183b63;
+        }
+
+
+        .recommend-box p {
+
+            color: #617b95;
+
+            font-size: 13px;
+
+            line-height: 1.5;
+        }
+
+
+        /* =========================================
+           FOOTER
+        ========================================== */
+
+        footer {
+
+            padding:
+                30px 6%;
+
+            text-align: center;
+
+            color: #6c86a0;
+
+            border-top:
+                1px solid #d9e8f1;
+
+            background:
+                #ffffff;
+        }
+
+
+        /* =========================================
+           RESPONSIVE
+        ========================================== */
+
+        @media(max-width:1000px) {
+
+            .hero,
+            .prediction-layout {
+
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .stats-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+
+            .vehicle-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media(max-width:700px) {
+
+            .navbar {
+
+                padding:
+                    0 20px;
+            }
+
+
+            .nav-links {
+
+                gap: 10px;
+            }
+
+
+            .nav-links a {
+
+                font-size: 11px;
+            }
+
+
+            section {
+
+                padding:
+                    50px 20px;
+            }
+
+
+            .hero {
+
+                padding:
+                    55px 20px;
+            }
+
+
+            .stats-grid,
+            .analytics-grid,
+            .vehicle-grid,
+            .form-grid,
+            .feature-grid,
+            .insights-grid {
+
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .segment-grid {
+
+                grid-template-columns:
+                    1fr;
+            }
+
+        }
+
+    </style>
+
 </head>
+
 
 <body>
 
+
 <header class="navbar">
-<div class="logo"><div class="logo-box">AI</div>DIGITAL SALES</div>
-<nav class="nav-links">
-<a href="#dashboard">Dashboard</a>
-<a href="#analytics">Analytics</a>
-<a href="#prediction">AI Prediction</a>
-<a href="{{ url_for('vehicle_page') }}">Vehicles</a>
-</nav>
+
+    <div class="logo">
+
+        <div class="logo-box">
+            AI
+        </div>
+
+        DIGITAL SALES
+
+    </div>
+
+
+    <nav class="nav-links">
+
+        <a href="#dashboard">
+            Dashboard
+        </a>
+
+        <a href="#analytics">
+            Analytics
+        </a>
+
+        <a href="#prediction">
+            AI Prediction
+        </a>
+
+        <a href="{{ url_for('vehicle_page') }}">
+            Vehicles
+        </a>
+
+        <a href="{{ url_for('logout') }}">
+            Logout
+        </a>
+
+    </nav>
+
 </header>
 
-<section class="hero" id="dashboard">
-<div>
-<div class="badge">✦ AI-POWERED DIGITAL SALES</div>
-<h1>Predict.<br><span class="gradient-text">Prioritize.</span><br>Sell Smarter.</h1>
-<p>An intelligent sales analytics platform focused on Tata Small Commercial Vehicles, using machine learning and sales data to predict demand and identify high-potential customer leads.</p>
-</div>
 
-<div class="hero-card">
-<small>AI SALES ENGINE</small>
-<h2>ML</h2>
-<div class="online">● Models Online</div>
-<ul class="hero-list">
-<li><a href="#analytics">Sales Forecasting →</a></li>
-<li><a href="#prediction">Lead Prioritization →</a></li>
-<li><a href="#prediction">Customer Analytics →</a></li>
-<li><a href="{{ url_for('vehicle_page') }}">Vehicle Performance →</a></li>
-<li><a href="#analytics">Demand Prediction →</a></li>
-<li><a href="#analytics">Sales Trend Analysis →</a></li>
-</ul>
-</div>
+<section class="hero" id="dashboard">
+
+    <div>
+
+        <div class="badge">
+            ✦ AI-POWERED DIGITAL SALES
+        </div>
+
+
+        <h1>
+            Predict.<br>
+            <span class="gradient-text">
+                Prioritize.
+            </span><br>
+            Sell Smarter.
+        </h1>
+
+
+        <p>
+
+            An intelligent sales analytics platform
+            focused on Tata Small Commercial Vehicles,
+            using machine learning and sales data to
+            predict demand and identify high-potential
+            customer leads.
+
+        </p>
+
+    </div>
+
+
+    <div class="hero-card">
+
+        <small>
+            AI SALES ENGINE
+        </small>
+
+        <h2>
+            ML
+        </h2>
+
+        <div class="online">
+            ● Models Online
+        </div>
+
+        <ul class="hero-list">
+
+            <li>
+                <a href="#analytics">
+                    Sales Forecasting →
+                </a>
+            </li>
+
+            <li>
+                <a href="#prediction">
+                    Lead Prioritization →
+                </a>
+            </li>
+
+            <li>
+                <a href="#prediction">
+                    Customer Analytics →
+                </a>
+            </li>
+
+            <li>
+                <a href="{{ url_for('vehicle_page') }}">
+                    Vehicle Performance →
+                </a>
+            </li>
+
+            <li>
+                <a href="#analytics">
+                    Demand Prediction →
+                </a>
+            </li>
+
+            <li>
+                <a href="#analytics">
+                    Sales Trend Analysis →
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
 </section>
+
 
 <section>
-<h2 class="section-title">Digital Sales Analytics</h2>
-<p class="section-subtitle">Machine-learning powered overview of your SCV sales system.</p>
 
-<div class="stats-grid">
-<div class="stat-card"><span>Total Customer Records</span><h3 class="blue">{{ "{:,}".format(total_records) }}</h3></div>
-<div class="stat-card"><span>Total Sales Units</span><h3 class="green">{{ "{:,}".format(total_sales) }}</h3></div>
-<div class="stat-card"><span>Average Sales / Record</span><h3 class="purple">{{ average_sales }}</h3></div>
-<div class="stat-card"><span>Lead Conversion</span><h3 class="orange">{{ lead_conversion }}%</h3></div>
-</div>
+    <h2 class="section-title">
+        Digital Sales Analytics
+    </h2>
+
+    <p class="section-subtitle">
+        Machine-learning powered overview of your
+        SCV sales system.
+    </p>
+
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+
+            <span>
+                Total Customer Records
+            </span>
+
+            <h3 class="blue">
+                {{ "{:,}".format(total_records) }}
+            </h3>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span>
+                Total Sales Units
+            </span>
+
+            <h3 class="green">
+                {{ "{:,}".format(total_sales) }}
+            </h3>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span>
+                Average Sales / Record
+            </span>
+
+            <h3 class="purple">
+                {{ average_sales }}
+            </h3>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span>
+                Lead Conversion
+            </span>
+
+            <h3 class="orange">
+                {{ lead_conversion }}%
+            </h3>
+
+        </div>
+
+    </div>
+
 </section>
+
 
 <section id="analytics">
-<h2 class="section-title">Analytics</h2>
-<p class="section-subtitle">Sales forecasting, demand prediction and sales trends from the SCV dataset.</p>
 
-<div class="analytics-grid">
-<div class="analytics-card">
-<h3>Sales Forecasting</h3>
-<div class="bar-row"><div class="bar-label"><span>Model R² Score</span><strong>76.4%</strong></div><div class="bar"><span style="width:76.4%"></span></div></div>
-<div class="bar-row"><div class="bar-label"><span>Prediction Accuracy</span><strong>76%</strong></div><div class="bar"><span style="width:76%"></span></div></div>
-</div>
+    <h2 class="section-title">
+        Analytics
+    </h2>
 
-<div class="analytics-card">
-<h3>Demand & Engagement</h3>
-<div class="bar-row"><div class="bar-label"><span>High Demand</span><strong>82%</strong></div><div class="bar"><span style="width:82%"></span></div></div>
-<div class="bar-row"><div class="bar-label"><span>Sales Opportunity</span><strong>81%</strong></div><div class="bar"><span style="width:81%"></span></div></div>
-<div class="bar-row"><div class="bar-label"><span>Customer Engagement</span><strong>74%</strong></div><div class="bar"><span style="width:74%"></span></div></div>
-</div>
-</div>
+    <p class="section-subtitle">
+        Sales forecasting, demand prediction and
+        sales trends from the SCV dataset.
+    </p>
 
-<div class="feature-grid" style="margin-top:20px">
-<div class="feature-card">
-<h3>📈 Monthly SCV Sales Trend</h3>
-<div class="chart-wrap"><canvas id="salesTrendChart"></canvas></div>
-</div>
 
-<div class="feature-card">
-<h3>🏆 Vehicle Ranking</h3>
-<div class="table-wrap">
-<table>
-<thead><tr><th>Rank</th><th>Vehicle</th><th>Total Sales</th></tr></thead>
-<tbody>
-{% for v in ranked_vehicles %}
-<tr><td><span class="rank-badge">#{{ v.rank }}</span></td><td>{{ v.name }}</td><td>{{ "{:,}".format(v.sales) }}</td></tr>
-{% endfor %}
-</tbody>
-</table>
-</div>
-</div>
-</div>
+    <div class="analytics-grid">
+
+
+        <div class="analytics-card">
+
+            <h3>
+                Sales Forecasting
+            </h3>
+
+
+            <div class="bar-row">
+
+                <div class="bar-label">
+
+                    <span>
+                        Model R² Score
+                    </span>
+
+                    <strong>
+                        76.4%
+                    </strong>
+
+                </div>
+
+
+                <div class="bar">
+
+                    <span style="width:76.4%">
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="bar-row">
+
+                <div class="bar-label">
+
+                    <span>
+                        Prediction Accuracy
+                    </span>
+
+                    <strong>
+                        76%
+                    </strong>
+
+                </div>
+
+
+                <div class="bar">
+
+                    <span style="width:76%">
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="analytics-card">
+
+            <h3>
+                Demand & Engagement
+            </h3>
+
+
+            <div class="bar-row">
+
+                <div class="bar-label">
+
+                    <span>
+                        High Demand
+                    </span>
+
+                    <strong>
+                        82%
+                    </strong>
+
+                </div>
+
+
+                <div class="bar">
+
+                    <span style="width:82%">
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="bar-row">
+
+                <div class="bar-label">
+
+                    <span>
+                        Sales Opportunity
+                    </span>
+
+                    <strong>
+                        81%
+                    </strong>
+
+                </div>
+
+
+                <div class="bar">
+
+                    <span style="width:81%">
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="bar-row">
+
+                <div class="bar-label">
+
+                    <span>
+                        Customer Engagement
+                    </span>
+
+                    <strong>
+                        74%
+                    </strong>
+
+                </div>
+
+
+                <div class="bar">
+
+                    <span style="width:74%">
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="feature-grid"
+         style="margin-top:20px">
+
+
+        <div class="feature-card">
+
+            <h3>
+                📈 Monthly SCV Sales Trend
+            </h3>
+
+            <div class="chart-wrap">
+
+                <canvas id="salesTrendChart">
+                </canvas>
+
+            </div>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <h3>
+                🏆 Vehicle Ranking
+            </h3>
+
+
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Rank
+                            </th>
+
+                            <th>
+                                Vehicle
+                            </th>
+
+                            <th>
+                                Total Sales
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        {% for v in ranked_vehicles %}
+
+                        <tr>
+
+                            <td>
+
+                                <span class="rank-badge">
+                                    #{{ v.rank }}
+                                </span>
+
+                            </td>
+
+                            <td>
+                                {{ v.name }}
+                            </td>
+
+                            <td>
+                                {{ "{:,}".format(v.sales) }}
+                            </td>
+
+                        </tr>
+
+                        {% endfor %}
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
+
 
 <section>
-<h2 class="section-title">📍 Market Analysis</h2>
-<p class="section-subtitle">Best-performing SCV by location.</p>
-<div class="feature-card">
-<div class="table-wrap">
-<table>
-<thead><tr><th>Location</th><th>Best SCV</th><th>Sales Units</th></tr></thead>
-<tbody>
-{% for item in location_analysis %}
-<tr><td>{{ item.location }}</td><td>{{ item.vehicle }}</td><td>{{ "{:,}".format(item.sales) }}</td></tr>
-{% endfor %}
-</tbody>
-</table>
-</div>
-</div>
+
+    <h2 class="section-title">
+        📍 Market Analysis
+    </h2>
+
+    <p class="section-subtitle">
+        Best-performing SCV by location.
+    </p>
+
+
+    <div class="feature-card">
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Location
+                        </th>
+
+                        <th>
+                            Best SCV
+                        </th>
+
+                        <th>
+                            Sales Units
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    {% for item in location_analysis %}
+
+                    <tr>
+
+                        <td>
+                            {{ item.location }}
+                        </td>
+
+                        <td>
+                            {{ item.vehicle }}
+                        </td>
+
+                        <td>
+                            {{ "{:,}".format(item.sales) }}
+                        </td>
+
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
 </section>
 
+
 <section>
-<h2 class="section-title">👥 Customer Segmentation</h2>
-<p class="section-subtitle">Customers grouped by monthly income level.</p>
-<div class="segment-grid">
-{% for segment in customer_segments %}
-<div class="segment">
-<span>{{ segment.name }}</span>
-<strong>{{ "{:,}".format(segment.count) }}</strong>
-<small style="color:#7891b2">{{ segment.percentage }}% of records</small>
-</div>
-{% endfor %}
-</div>
+
+    <h2 class="section-title">
+        👥 Customer Segmentation
+    </h2>
+
+    <p class="section-subtitle">
+        Customers grouped by monthly income level.
+    </p>
+
+
+    <div class="segment-grid">
+
+        {% for segment in customer_segments %}
+
+        <div class="segment">
+
+            <span>
+                {{ segment.name }}
+            </span>
+
+            <strong>
+                {{ "{:,}".format(segment.count) }}
+            </strong>
+
+            <small>
+                {{ segment.percentage }}% of records
+            </small>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
 </section>
+
 
 <section id="vehicles">
-<h2 class="section-title">Small Commercial Vehicles</h2>
-<p class="section-subtitle">Vehicle portfolio used in the digital sales analysis.</p>
 
-<div class="vehicle-grid">
-<div class="vehicle-card"><div class="vehicle-photo"><img src="{{ url_for('static', filename='vehicles/ace/ace.jpg') }}" alt="Tata Ace Gold"></div><div class="vehicle-info"><h3>Tata Ace Gold</h3><p>Small Commercial Vehicle</p></div></div>
-<div class="vehicle-card"><div class="vehicle-photo"><img src="{{ url_for('static', filename='vehicles/intra_v10/intra_v10.jpg') }}" alt="Tata Intra V10"></div><div class="vehicle-info"><h3>Tata Intra V10</h3><p>Compact Commercial Vehicle</p></div></div>
-<div class="vehicle-card"><div class="vehicle-photo"><img src="{{ url_for('static', filename='vehicles/intra_v30/intra_v30.jpg') }}" alt="Tata Intra V30"></div><div class="vehicle-info"><h3>Tata Intra V30</h3><p>Commercial Pickup</p></div></div>
-<div class="vehicle-card"><div class="vehicle-photo"><img src="{{ url_for('static', filename='vehicles/winger/winger.jpg') }}" alt="Tata Winger"></div><div class="vehicle-info"><h3>Tata Winger</h3><p>Commercial Passenger Vehicle</p></div></div>
-<div class="vehicle-card"><div class="vehicle-photo"><img src="{{ url_for('static', filename='vehicles/yodha/yodha.jpg') }}" alt="Tata Yodha"></div><div class="vehicle-info"><h3>Tata Yodha</h3><p>Commercial Pickup</p></div></div>
-</div>
+    <h2 class="section-title">
+        Small Commercial Vehicles
+    </h2>
+
+    <p class="section-subtitle">
+        Vehicle portfolio used in the digital sales
+        analysis.
+    </p>
+
+
+    <div class="vehicle-grid">
+
+
+        <div class="vehicle-card">
+
+            <div class="vehicle-photo">
+
+                <img
+                    src="{{ url_for(
+                        'static',
+                        filename='vehicles/ace/ace.jpg'
+                    ) }}"
+                    alt="Tata Ace Gold"
+                >
+
+            </div>
+
+            <div class="vehicle-info">
+
+                <h3>
+                    Tata Ace Gold
+                </h3>
+
+                <p>
+                    Small Commercial Vehicle
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="vehicle-card">
+
+            <div class="vehicle-photo">
+
+                <img
+                    src="{{ url_for(
+                        'static',
+                        filename='vehicles/intra_v10/intra_v10.jpg'
+                    ) }}"
+                    alt="Tata Intra V10"
+                >
+
+            </div>
+
+            <div class="vehicle-info">
+
+                <h3>
+                    Tata Intra V10
+                </h3>
+
+                <p>
+                    Compact Commercial Vehicle
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="vehicle-card">
+
+            <div class="vehicle-photo">
+
+                <img
+                    src="{{ url_for(
+                        'static',
+                        filename='vehicles/intra_v30/intra_v30.jpg'
+                    ) }}"
+                    alt="Tata Intra V30"
+                >
+
+            </div>
+
+            <div class="vehicle-info">
+
+                <h3>
+                    Tata Intra V30
+                </h3>
+
+                <p>
+                    Commercial Pickup
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="vehicle-card">
+
+            <div class="vehicle-photo">
+
+                <img
+                    src="{{ url_for(
+                        'static',
+                        filename='vehicles/winger/winger.jpg'
+                    ) }}"
+                    alt="Tata Winger"
+                >
+
+            </div>
+
+            <div class="vehicle-info">
+
+                <h3>
+                    Tata Winger
+                </h3>
+
+                <p>
+                    Commercial Passenger Vehicle
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="vehicle-card">
+
+            <div class="vehicle-photo">
+
+                <img
+                    src="{{ url_for(
+                        'static',
+                        filename='vehicles/yodha/yodha.jpg'
+                    ) }}"
+                    alt="Tata Yodha"
+                >
+
+            </div>
+
+            <div class="vehicle-info">
+
+                <h3>
+                    Tata Yodha
+                </h3>
+
+                <p>
+                    Commercial Pickup
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
 </section>
+
 
 <section id="insights">
-<h2 class="section-title">💡 AI Sales Insights</h2>
-<p class="section-subtitle">Automatically generated observations from the SCV sales data.</p>
-<div class="insights-grid">
-{% for insight in insights %}
-<div class="insight-card"><b>AI INSIGHT</b>{{ insight }}</div>
-{% endfor %}
-</div>
+
+    <h2 class="section-title">
+        💡 AI Sales Insights
+    </h2>
+
+    <p class="section-subtitle">
+        Automatically generated observations from
+        the SCV sales data.
+    </p>
+
+
+    <div class="insights-grid">
+
+        {% for insight in insights %}
+
+        <div class="insight-card">
+
+            <b>
+                AI INSIGHT
+            </b>
+
+            {{ insight }}
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
 </section>
+
 
 <section id="prediction">
-<h2 class="section-title">AI Customer Analysis</h2>
-<p class="section-subtitle">Enter customer and vehicle information to generate an AI-powered sales prediction.</p>
 
-<div class="prediction-layout">
-<div class="form-card">
-<form action="/predict" method="POST">
-<div class="form-grid">
+    <h2 class="section-title">
+        AI Customer Analysis
+    </h2>
 
-<div class="field"><label>Customer Age</label><input type="number" name="customer_age" value="29" required></div>
+    <p class="section-subtitle">
+        Enter customer and vehicle information to
+        generate an AI-powered sales prediction.
+    </p>
 
-<div class="field"><label>Location</label><select name="location" required>{% for location in locations %}<option value="{{ location }}">{{ location }}</option>{% endfor %}</select></div>
 
-<div class="field"><label>Budget (₹)</label><input type="number" name="budget" value="900000" required></div>
+    <div class="prediction-layout">
 
-<div class="field"><label>Vehicle Model</label><select name="vehicle_model" required>{% for vehicle in vehicles %}<option value="{{ vehicle }}">{{ vehicle }}</option>{% endfor %}</select></div>
 
-<div class="field"><label>Fuel Type</label><select name="fuel_type" required>{% for fuel in fuel_types %}<option value="{{ fuel }}">{{ fuel }}</option>{% endfor %}</select></div>
+        <div class="form-card">
 
-<div class="field"><label>Previous Vehicle</label><select name="previous_vehicle"><option value="None">None</option>{% for previous in previous_vehicles %}{% if previous != "None" %}<option value="{{ previous }}">{{ previous }}</option>{% endif %}{% endfor %}</select></div>
+            <form
+                action="/predict"
+                method="POST"
+            >
 
-<div class="field"><label>Loan Required</label><select name="loan_required" required><option value="Yes">Yes</option><option value="No">No</option></select></div>
+                <div class="form-grid">
 
-<div class="field"><label>Usage Type</label><select name="usage_type" required>{% for usage in usage_types %}<option value="{{ usage }}">{{ usage }}</option>{% endfor %}</select></div>
 
-<div class="field"><label>Monthly Income (₹)</label><input type="number" name="monthly_income" value="60000" required></div>
+                    <div class="field">
 
-<div class="field"><label>Lead Source</label><select name="lead_source" required>{% for source in lead_sources %}<option value="{{ source }}">{{ source }}</option>{% endfor %}</select></div>
+                        <label>
+                            Customer Age
+                        </label>
 
-<div class="field"><label>Month</label><select name="month" required>{% for i in range(1,13) %}<option value="{{ i }}">{{ months[i-1] }}</option>{% endfor %}</select></div>
+                        <input
+                            type="number"
+                            name="customer_age"
+                            value="29"
+                            required
+                        >
 
-</div>
+                    </div>
 
-<button type="submit" class="predict-button">✦ Generate AI Prediction</button>
-</form>
-</div>
 
-<div class="result-card">
-<span class="priority">AI PREDICTION</span>
+                    <div class="field">
 
-{% if prediction is defined %}
-<div class="result-number">{{ prediction }}</div>
-<div class="result-label">Predicted Sales Units</div>
-<div class="result-divider"></div>
+                        <label>
+                            Location
+                        </label>
 
-<div class="result-row">
-<div><span>Lead Conversion Probability</span><strong>{{ lead_probability }}%</strong></div>
-<div><span>Lead Status</span><strong>{{ lead_status }}</strong></div>
-</div>
+                        <select
+                            name="location"
+                            required
+                        >
 
-<div class="recommend-box">
-<div class="title">AI VEHICLE RECOMMENDATION</div>
-<h3>{{ recommended_vehicle }}</h3>
-<p>Recommendation confidence: {{ recommendation_confidence }}%</p>
-</div>
+                            {% for location in locations %}
 
-<div class="recommend-box">
-<div class="title">SALES TEAM ACTION</div>
-<p>{{ recommendation }}</p>
-</div>
+                            <option
+                                value="{{ location }}"
+                            >
+                                {{ location }}
+                            </option>
 
-{% else %}
-<div class="result-number">—</div>
-<div class="result-label">Generate a prediction to see AI results.</div>
-<div class="result-divider"></div>
-<div class="result-row">
-<div><span>Expected Sales</span><strong>—</strong></div>
-<div><span>Lead Status</span><strong>Waiting</strong></div>
-</div>
-{% endif %}
-</div>
-</div>
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Budget (₹)
+                        </label>
+
+                        <input
+                            type="number"
+                            name="budget"
+                            value="900000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Vehicle Model
+                        </label>
+
+                        <select
+                            name="vehicle_model"
+                            required
+                        >
+
+                            {% for vehicle in vehicles %}
+
+                            <option
+                                value="{{ vehicle }}"
+                            >
+                                {{ vehicle }}
+                            </option>
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Fuel Type
+                        </label>
+
+                        <select
+                            name="fuel_type"
+                            required
+                        >
+
+                            {% for fuel in fuel_types %}
+
+                            <option
+                                value="{{ fuel }}"
+                            >
+                                {{ fuel }}
+                            </option>
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Previous Vehicle
+                        </label>
+
+                        <select
+                            name="previous_vehicle"
+                        >
+
+                            <option value="None">
+                                None
+                            </option>
+
+                            {% for previous in previous_vehicles %}
+
+                                {% if previous != "None" %}
+
+                                <option
+                                    value="{{ previous }}"
+                                >
+                                    {{ previous }}
+                                </option>
+
+                                {% endif %}
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Loan Required
+                        </label>
+
+                        <select
+                            name="loan_required"
+                            required
+                        >
+
+                            <option value="Yes">
+                                Yes
+                            </option>
+
+                            <option value="No">
+                                No
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Usage Type
+                        </label>
+
+                        <select
+                            name="usage_type"
+                            required
+                        >
+
+                            {% for usage in usage_types %}
+
+                            <option
+                                value="{{ usage }}"
+                            >
+                                {{ usage }}
+                            </option>
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Monthly Income (₹)
+                        </label>
+
+                        <input
+                            type="number"
+                            name="monthly_income"
+                            value="60000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Lead Source
+                        </label>
+
+                        <select
+                            name="lead_source"
+                            required
+                        >
+
+                            {% for source in lead_sources %}
+
+                            <option
+                                value="{{ source }}"
+                            >
+                                {{ source }}
+                            </option>
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Month
+                        </label>
+
+                        <select
+                            name="month"
+                            required
+                        >
+
+                            {% for i in range(1,13) %}
+
+                            <option
+                                value="{{ i }}"
+                            >
+                                {{ months[i-1] }}
+                            </option>
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="predict-button"
+                >
+
+                    ✦ Generate AI Prediction
+
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <div class="result-card">
+
+            <span class="priority">
+                AI PREDICTION
+            </span>
+
+
+            {% if prediction is defined %}
+
+            <div class="result-number">
+                {{ prediction }}
+            </div>
+
+            <div class="result-label">
+                Predicted Sales Units
+            </div>
+
+
+            <div class="result-divider">
+            </div>
+
+
+            <div class="result-row">
+
+                <div>
+
+                    <span>
+                        Lead Conversion Probability
+                    </span>
+
+                    <strong>
+                        {{ lead_probability }}%
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Lead Status
+                    </span>
+
+                    <strong>
+                        {{ lead_status }}
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="recommend-box">
+
+                <div class="title">
+                    AI VEHICLE RECOMMENDATION
+                </div>
+
+                <h3>
+                    {{ recommended_vehicle }}
+                </h3>
+
+                <p>
+                    Recommendation confidence:
+                    {{ recommendation_confidence }}%
+                </p>
+
+            </div>
+
+
+            <div class="recommend-box">
+
+                <div class="title">
+                    SALES TEAM ACTION
+                </div>
+
+                <p>
+                    {{ recommendation }}
+                </p>
+
+            </div>
+
+
+            {% else %}
+
+            <div class="result-number">
+                —
+            </div>
+
+            <div class="result-label">
+                Generate a prediction to see AI results.
+            </div>
+
+            <div class="result-divider">
+            </div>
+
+            <div class="result-row">
+
+                <div>
+
+                    <span>
+                        Expected Sales
+                    </span>
+
+                    <strong>
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Lead Status
+                    </span>
+
+                    <strong>
+                        Waiting
+                    </strong>
+
+                </div>
+
+            </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
 </section>
 
-<footer>Digital Sales AI • Machine Learning Powered SCV Sales Analytics</footer>
+
+<footer>
+
+    Digital Sales AI • Machine Learning Powered
+    SCV Sales Analytics
+
+</footer>
+
 
 <script>
-const monthlyData = {{ monthly_trend | tojson }};
-const months = {{ months | tojson }};
 
-const vehicleNames = [
-    "Tata Ace Gold",
-    "Tata Intra V10",
-    "Tata Intra V30",
-    "Tata Yodha",
-    "Tata Winger"
-];
+    const monthlyData =
+        {{ monthly_trend | tojson }};
 
-const ctx = document.getElementById("salesTrendChart");
+    const months =
+        {{ months | tojson }};
 
-new Chart(ctx, {
-    type: "line",
-    data: {
-        labels: months,
-        datasets: vehicleNames.map(vehicle => ({
-            label: vehicle,
-            data: monthlyData.map(row => row[vehicle]),
-            tension: 0.3,
-            fill: false
-        }))
-    },
-    options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-            legend: {
-                labels: { color: "#b8c9df" }
-            }
+
+    const vehicleNames = [
+
+        "Tata Ace Gold",
+
+        "Tata Intra V10",
+
+        "Tata Intra V30",
+
+        "Tata Yodha",
+
+        "Tata Winger"
+
+    ];
+
+
+    const ctx =
+        document.getElementById(
+            "salesTrendChart"
+        );
+
+
+    new Chart(ctx, {
+
+        type: "line",
+
+
+        data: {
+
+            labels: months,
+
+
+            datasets:
+
+                vehicleNames.map(
+                    vehicle => ({
+
+                        label: vehicle,
+
+                        data:
+                            monthlyData.map(
+                                row =>
+                                    row[vehicle]
+                            ),
+
+                        tension: 0.3,
+
+                        fill: false
+
+                    })
+                )
+
         },
-        scales: {
-            x: {
-                ticks: { color: "#7891b2" },
-                grid: { color: "rgba(120,145,178,.08)" }
+
+
+        options: {
+
+            responsive: true,
+
+            maintainAspectRatio: false,
+
+
+            plugins: {
+
+                legend: {
+
+                    labels: {
+
+                        color:
+                            "#526f8c"
+
+                    }
+
+                }
+
             },
-            y: {
-                ticks: { color: "#7891b2" },
-                grid: { color: "rgba(120,145,178,.08)" }
+
+
+            scales: {
+
+                x: {
+
+                    ticks: {
+
+                        color:
+                            "#66819d"
+
+                    },
+
+                    grid: {
+
+                        color:
+                            "rgba(82,111,140,.10)"
+
+                    }
+
+                },
+
+
+                y: {
+
+                    ticks: {
+
+                        color:
+                            "#66819d"
+
+                    },
+
+                    grid: {
+
+                        color:
+                            "rgba(82,111,140,.10)"
+
+                    }
+
+                }
+
             }
+
         }
-    }
-});
+
+    });
+
 </script>
 
+
 </body>
+
 </html>
