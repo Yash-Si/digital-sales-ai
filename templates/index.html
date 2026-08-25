@@ -1,4 +1,3 @@
-```
 <!DOCTYPE html>
 <html lang="en">
 
@@ -2043,7 +2042,7 @@
                         <input
                             type="number"
                             name="customer_age"
-                            value="29"
+                            value="{{ form_data.customer_age if form_data is defined else '29' }}"
                             required
                         >
 
@@ -2085,7 +2084,7 @@
                         <input
                             type="number"
                             name="budget"
-                            value="900000"
+                            value="{{ form_data.budget if form_data is defined else '900000' }}"
                             required
                         >
 
@@ -2188,11 +2187,17 @@
                             required
                         >
 
-                            <option value="Yes">
+                            <option
+                                value="Yes"
+                                {% if form_data is defined and form_data.loan_required == "Yes" %}selected{% endif %}
+                            >
                                 Yes
                             </option>
 
-                            <option value="No">
+                            <option
+                                value="No"
+                                {% if form_data is defined and form_data.loan_required == "No" %}selected{% endif %}
+                            >
                                 No
                             </option>
 
@@ -2216,6 +2221,7 @@
 
                             <option
                                 value="{{ usage }}"
+                                {% if form_data is defined and form_data.usage_type == usage %}selected{% endif %}
                             >
                                 {{ usage }}
                             </option>
@@ -2236,7 +2242,7 @@
                         <input
                             type="number"
                             name="monthly_income"
-                            value="60000"
+                            value="{{ form_data.monthly_income if form_data is defined else '60000' }}"
                             required
                         >
 
@@ -2258,6 +2264,7 @@
 
                             <option
                                 value="{{ source }}"
+                                {% if form_data is defined and form_data.lead_source == source %}selected{% endif %}
                             >
                                 {{ source }}
                             </option>
@@ -2284,6 +2291,7 @@
 
                             <option
                                 value="{{ i }}"
+                                {% if form_data is defined and form_data.month == i|string %}selected{% endif %}
                             >
                                 {{ months[i-1] }}
                             </option>
@@ -2588,7 +2596,23 @@
 </script>
 
 
+<!-- AUTO SCROLL TO AI PREDICTION AFTER GENERATION -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    {% if prediction is defined and prediction is not none %}
+    const predictionSection = document.getElementById("prediction");
+    if (predictionSection) {
+        setTimeout(function () {
+            predictionSection.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }, 150);
+    }
+    {% endif %}
+});
+</script>
+
 </body>
 
 </html>
-```
