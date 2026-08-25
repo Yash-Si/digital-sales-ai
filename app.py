@@ -459,22 +459,42 @@ def home():
 
 
     # =====================================================
-    # DEFAULT PREDICTION VALUES
+    # PREDICTION / FORM STATE
     # =====================================================
 
-    prediction = 0
+    # Keep the values entered by the user after prediction.
+    form_data = session.get("form_data", {})
 
-    lead_probability = 0
+    prediction = session.get("prediction", 0)
 
-    lead_status = "Not Generated"
 
-    recommended_vehicle = best_vehicle
+    lead_probability = session.get("lead_probability", 0)
 
-    recommendation_confidence = 0
+    lead_status = session.get(
+        "lead_status",
+        "Not Generated"
+    )
 
-    recommendation = (
+    recommended_vehicle = session.get(
+        "recommended_vehicle",
+        best_vehicle
+    )
+
+    recommendation_confidence = session.get(
+        "recommendation_confidence",
+        0
+    )
+
+    recommendation = session.get(
+        "recommendation",
         "Enter customer details and generate "
         "an AI prediction."
+    )
+
+    # Scroll only immediately after a prediction.
+    scroll_to_prediction = session.pop(
+        "scroll_to_prediction",
+        False
     )
 
 
@@ -568,7 +588,13 @@ def home():
             recommendation_confidence
         ),
 
-        recommendation=recommendation
+        recommendation=recommendation,
+
+        # Preserve the user's submitted form values
+        form_data=form_data,
+
+        # Scroll to AI result only after Generate AI Prediction
+        scroll_to_prediction=scroll_to_prediction
 
     )
 
@@ -653,14 +679,7 @@ def predict():
 
     if not session.get("logged_in"):
 
-        return jsonify({
-
-            "success": False,
-
-            "error":
-                "Please login first."
-
-        }), 401
+        return redirect(url_for("login"))
 
 
     try:
@@ -909,45 +928,23 @@ def predict():
 
 
         # -------------------------------------------------
-        # JSON RESPONSE
+        # SAVE PREDICTION + FORM VALUES
         # -------------------------------------------------
+        # Store everything in the Flask session, then return
+        # to the normal dashboard. This keeps login/dashboard
+        # behavior unchanged and lets index.html restore the
+        # exact values the user submitted.
 
-        return jsonify({
+        session["form_data"] = data
+        session["prediction"] = sales_prediction
+        session["lead_probability"] = lead_probability
+        session["lead_status"] = lead_status
+        session["recommended_vehicle"] = recommended_vehicle
+        session["recommendation_confidence"] = recommendation_confidence
+        session["recommendation"] = recommendation
+        session["scroll_to_prediction"] = True
 
-            "success": True,
-
-            "prediction":
-                sales_prediction,
-
-            "sales_prediction":
-                sales_prediction,
-
-            "lead_prediction":
-                lead_prediction,
-
-            "lead_probability":
-                lead_probability,
-
-            "conversion_probability":
-                lead_probability,
-
-            "lead_status":
-                lead_status,
-
-            "priority":
-                lead_status,
-
-            "recommended_vehicle":
-                recommended_vehicle,
-
-            "recommendation_confidence":
-                recommendation_confidence,
-
-            "recommendation":
-                recommendation
-
-        })
-
+        return redirect(url_for("home"))
 
     except Exception as e:
 
