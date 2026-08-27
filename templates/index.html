@@ -1281,6 +1281,14 @@
             Vehicles
         </a>
 
+        <!-- =========================================
+             NEW: DEALER DETAILS
+        ========================================== -->
+
+        <a href="{{ url_for('dealer_page') }}">
+            Dealer Details
+        </a>
+
         <a href="{{ url_for('logout') }}">
             Logout
         </a>
@@ -2597,21 +2605,47 @@
 
 
 <!-- AUTO SCROLL TO AI PREDICTION AFTER GENERATION -->
+
 <script>
-document.addEventListener("DOMContentLoaded", function () {
-    {% if prediction is defined and prediction is not none %}
-    const predictionSection = document.getElementById("prediction");
-    if (predictionSection) {
-        setTimeout(function () {
-            predictionSection.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-        }, 150);
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+        {% if prediction is defined and prediction is not none %}
+
+        const predictionSection =
+            document.getElementById(
+                "prediction"
+            );
+
+
+        if (predictionSection) {
+
+            setTimeout(
+                function () {
+
+                    predictionSection.scrollIntoView({
+
+                        behavior: "smooth",
+
+                        block: "start"
+
+                    });
+
+                },
+                150
+            );
+
+        }
+
+        {% endif %}
+
     }
-    {% endif %}
-});
+);
+
 </script>
+
 
 </body>
 
