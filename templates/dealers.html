@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dealer Details | Digital Sales AI</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf6ff;
+            color: #1e293b;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        nav {
+            height: 76px;
+            background: white;
+            border-bottom: 1px solid #cfe4f8;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 5%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo-box {
+            width: 50px;
+            height: 50px;
+
+            background: #176dcc;
+            color: white;
+
+            border-radius: 15px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo-text {
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #334155;
+            font-weight: 600;
+        }
+
+        .nav-links a:hover {
+            color: #176dcc;
+        }
+
+        .active {
+            color: #176dcc !important;
+        }
+
+        /* ================= PAGE ================= */
+
+        .container {
+            width: 90%;
+            max-width: 1500px;
+            margin: 45px auto;
+        }
+
+        .badge {
+            display: inline-block;
+
+            padding: 10px 20px;
+
+            border: 1px solid #3698ed;
+            border-radius: 25px;
+
+            color: #0754a0;
+            font-size: 14px;
+            font-weight: bold;
+
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        h1 span {
+            color: #176dcc;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #536b87;
+            max-width: 900px;
+        }
+
+        /* ================= SUMMARY ================= */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+
+            margin-top: 40px;
+        }
+
+        .stat-card {
+            background: white;
+            border: 1px solid #cfe4f8;
+
+            border-radius: 18px;
+
+            padding: 25px;
+
+            box-shadow: 0 8px 25px rgba(38, 110, 170, 0.08);
+        }
+
+        .stat-title {
+            color: #64748b;
+            font-size: 15px;
+        }
+
+        .stat-value {
+            color: #0754a0;
+            font-size: 32px;
+            font-weight: 800;
+
+            margin-top: 8px;
+        }
+
+        .green {
+            color: #159447;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 7px;
+        }
+
+        /* ================= MODULES ================= */
+
+        .modules {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+
+            margin-top: 40px;
+        }
+
+        .module {
+            background: white;
+
+            border: 1px solid #cfe4f8;
+
+            border-radius: 20px;
+
+            padding: 28px;
+
+            min-height: 230px;
+
+            box-shadow: 0 8px 25px rgba(38, 110, 170, 0.08);
+        }
+
+        .icon {
+            width: 55px;
+            height: 55px;
+
+            border-radius: 15px;
+
+            background: #dff0ff;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 28px;
+
+            margin-bottom: 20px;
+        }
+
+        .module h2 {
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .module p {
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 22px;
+        }
+
+        .btn {
+            display: inline-block;
+
+            background: #1976d2;
+            color: white;
+
+            text-decoration: none;
+
+            padding: 12px 20px;
+
+            border-radius: 10px;
+
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #0d5ca8;
+        }
+
+        /* ================= TABLE ================= */
+
+        .table-card {
+            background: white;
+
+            border-radius: 20px;
+
+            border: 1px solid #cfe4f8;
+
+            margin-top: 40px;
+
+            padding: 25px;
+
+            overflow-x: auto;
+        }
+
+        .table-card h2 {
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 900px;
+        }
+
+        th {
+            text-align: left;
+
+            background: #eff7ff;
+
+            color: #31577e;
+
+            padding: 14px;
+        }
+
+        td {
+            padding: 14px;
+
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        tr:hover {
+            background: #f8fbff;
+        }
+
+        .status {
+            padding: 6px 12px;
+            border-radius: 20px;
+
+            font-size: 12px;
+            font-weight: bold;
+
+            background: #dcfce7;
+            color: #15803d;
+        }
+
+        @media(max-width: 1000px) {
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .modules {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media(max-width: 650px) {
+
+            .stats,
+            .modules {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+
+        <div class="logo-box">
+            AI
+        </div>
+
+        <div class="logo-text">
+            DIGITAL SALES
+        </div>
+
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="{{ url_for('home') }}">
+            Dashboard
+        </a>
+
+        <a href="{{ url_for('home') }}">
+            Analytics
+        </a>
+
+        <a href="{{ url_for('home') }}">
+            AI Prediction
+        </a>
+
+        <a href="{{ url_for('vehicle_page') }}">
+            Vehicles
+        </a>
+
+        <a href="{{ url_for('dealer_page') }}"
+           class="active">
+            Dealer Details
+        </a>
+
+        <a href="{{ url_for('logout') }}">
+            Logout
+        </a>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<div class="container">
+
+
+    <div class="badge">
+        ✦ DEALER MANAGEMENT SYSTEM
+    </div>
+
+
+    <h1>
+        Lucknow <span>Dealer Network</span>
+    </h1>
+
+
+    <p class="subtitle">
+
+        Manage Tata Motors commercial vehicle dealers,
+        inventory, orders, vehicle allocation, dispatch,
+        dealer performance, issues and AI-powered demand
+        prediction from one centralized dashboard.
+
+    </p>
+
+
+
+    <!-- ================= STATS ================= -->
+
+    <div class="stats">
+
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Total Dealers
+            </div>
+
+            <div class="stat-value">
+                {{ total_dealers }}
+            </div>
+
+            <div class="green">
+                ● {{ active_dealers }} Active Network
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Total Inventory
+            </div>
+
+            <div class="stat-value">
+                {{ "{:,}".format(total_inventory) }}
+            </div>
+
+            <div class="green">
+                Vehicles in Stock
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Pending Orders
+            </div>
+
+            <div class="stat-value">
+                {{ "{:,}".format(pending_orders) }}
+            </div>
+
+            <div class="green">
+                Awaiting Allocation
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Monthly Sales
+            </div>
+
+            <div class="stat-value">
+                {{ "{:,}".format(total_sales) }}
+            </div>
+
+            <div class="green">
+                Dealer Network
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Open Tickets
+            </div>
+
+            <div class="stat-value">
+                {{ open_tickets }}
+            </div>
+
+            <div class="green">
+                Require Attention
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= MODULES ================= -->
+
+    <div class="modules">
+
+
+        <!-- INVENTORY -->
+
+        <div class="module">
+
+            <div class="icon">
+                🚘
+            </div>
+
+            <h2>
+                Vehicle Inventory
+            </h2>
+
+            <p>
+                View available Tata SCV vehicles
+                at each dealer and monitor current
+                inventory levels.
+            </p>
+
+            <a href="{{ url_for('dealer_inventory') }}"
+               class="btn">
+
+                View Inventory →
+
+            </a>
+
+        </div>
+
+
+
+        <!-- ORDERS -->
+
+        <div class="module">
+
+            <div class="icon">
+                📦
+            </div>
+
+            <h2>
+                Dealer Orders
+            </h2>
+
+            <p>
+                Monitor dealer requests, approvals,
+                quantities and pending order status.
+            </p>
+
+            <a href="{{ url_for('dealer_orders') }}"
+               class="btn">
+
+                View Orders →
+
+            </a>
+
+        </div>
+
+
+
+        <!-- DISPATCH -->
+
+        <div class="module">
+
+            <div class="icon">
+                🚚
+            </div>
+
+            <h2>
+                Vehicle Allocation & Dispatch
+            </h2>
+
+            <p>
+                Track vehicles from dealer order
+                approval through allocation,
+                dispatch and delivery.
+            </p>
+
+            <a href="{{ url_for('dealer_dispatch') }}"
+               class="btn">
+
+                Track Dispatch →
+
+            </a>
+
+        </div>
+
+
+
+        <!-- TICKETS -->
+
+        <div class="module">
+
+            <div class="icon">
+                🎫
+            </div>
+
+            <h2>
+                Dealer Issue / Ticket Management
+            </h2>
+
+            <p>
+                Manage dealer complaints,
+                support requests and unresolved
+                operational issues.
+            </p>
+
+            <a href="{{ url_for('dealer_tickets') }}"
+               class="btn">
+
+                Manage Tickets →
+
+            </a>
+
+        </div>
+
+
+
+        <!-- PERFORMANCE -->
+
+        <div class="module">
+
+            <div class="icon">
+                📊
+            </div>
+
+            <h2>
+                Dealer Performance Dashboard
+            </h2>
+
+            <p>
+                Analyse dealer sales, target
+                achievement, inventory turnover
+                and performance.
+            </p>
+
+            <a href="{{ url_for('dealer_performance') }}"
+               class="btn">
+
+                View Performance →
+
+            </a>
+
+        </div>
+
+
+
+        <!-- ANALYTICS -->
+
+        <div class="module">
+
+            <div class="icon">
+                📈
+            </div>
+
+            <h2>
+                Sales & Inventory Analytics
+            </h2>
+
+            <p>
+                Compare dealer sales, inventory
+                levels and regional performance
+                trends.
+            </p>
+
+            <a href="{{ url_for('dealer_analytics') }}"
+               class="btn">
+
+                View Analytics →
+
+            </a>
+
+        </div>
+
+
+
+        <!-- DEMAND -->
+
+        <div class="module">
+
+            <div class="icon">
+                🤖
+            </div>
+
+            <h2>
+                Demand Prediction
+            </h2>
+
+            <p>
+                Estimate next-month dealer demand
+                using sales, inventory and pending
+                orders.
+            </p>
+
+            <a href="{{ url_for('dealer_demand') }}"
+               class="btn">
+
+                Predict Demand →
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= DEALER TABLE ================= -->
+
+    <div class="table-card">
+
+        <h2>
+            Lucknow Dealer Network
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Dealer Code</th>
+                    <th>Dealer Name</th>
+                    <th>City</th>
+                    <th>Primary SCV</th>
+                    <th>Inventory</th>
+                    <th>Monthly Sales</th>
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+            {% for dealer in dealers %}
+
+                <tr>
+
+                    <td>
+                        {{ dealer.get("Dealer Code", "") }}
+                    </td>
+
+                    <td>
+                        <strong>
+                            {{ dealer.get("Dealer Name", "") }}
+                        </strong>
+                    </td>
+
+                    <td>
+                        {{ dealer.get("City", "") }}
+                    </td>
+
+                    <td>
+                        {{ dealer.get("Primary SCV", "") }}
+                    </td>
+
+                    <td>
+                        {{ dealer.get("Total Inventory", 0) }}
+                    </td>
+
+                    <td>
+                        {{ dealer.get("Monthly Sales Units", 0) }}
+                    </td>
+
+                    <td>
+
+                        <span class="status">
+
+                            {{ dealer.get(
+                                "Dealer Status",
+                                "Active"
+                            ) }}
+
+                        </span>
+
+                    </td>
+
+                </tr>
+
+            {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+</div>
+
+</body>
+
+</html>
