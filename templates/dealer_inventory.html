@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vehicle Inventory | Digital Sales AI</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf6ff;
+            color: #1e293b;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        nav {
+            height: 76px;
+            background: white;
+            border-bottom: 1px solid #cfe4f8;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 5%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo-box {
+            width: 50px;
+            height: 50px;
+
+            background: #176dcc;
+            color: white;
+
+            border-radius: 15px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo-text {
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #334155;
+            font-weight: 600;
+        }
+
+        .nav-links a:hover {
+            color: #176dcc;
+        }
+
+        .active {
+            color: #176dcc !important;
+        }
+
+        /* ================= PAGE ================= */
+
+        .container {
+            width: 90%;
+            max-width: 1500px;
+            margin: 45px auto;
+        }
+
+        .badge {
+            display: inline-block;
+
+            padding: 10px 20px;
+
+            border: 1px solid #3698ed;
+            border-radius: 25px;
+
+            color: #0754a0;
+
+            font-size: 14px;
+            font-weight: bold;
+
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        h1 span {
+            color: #176dcc;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #536b87;
+            max-width: 950px;
+        }
+
+        /* ================= BACK BUTTON ================= */
+
+        .back-btn {
+            display: inline-block;
+
+            margin-top: 20px;
+
+            padding: 11px 18px;
+
+            background: white;
+            color: #176dcc;
+
+            border: 1px solid #3698ed;
+            border-radius: 10px;
+
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-btn:hover {
+            background: #176dcc;
+            color: white;
+        }
+
+        /* ================= SUMMARY ================= */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 20px;
+
+            margin-top: 40px;
+        }
+
+        .stat-card {
+            background: white;
+
+            border: 1px solid #cfe4f8;
+            border-radius: 18px;
+
+            padding: 25px;
+
+            box-shadow: 0 8px 25px rgba(38, 110, 170, 0.08);
+        }
+
+        .stat-title {
+            color: #64748b;
+            font-size: 15px;
+        }
+
+        .stat-value {
+            color: #0754a0;
+
+            font-size: 32px;
+            font-weight: 800;
+
+            margin-top: 8px;
+        }
+
+        .green {
+            color: #159447;
+
+            font-size: 13px;
+            font-weight: bold;
+
+            margin-top: 7px;
+        }
+
+        /* ================= TABLE CARD ================= */
+
+        .table-card {
+            background: white;
+
+            border: 1px solid #cfe4f8;
+            border-radius: 20px;
+
+            padding: 30px;
+
+            margin-top: 35px;
+
+            box-shadow: 0 8px 25px rgba(38, 110, 170, 0.08);
+        }
+
+        .table-card h2 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .table-description {
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        .table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 900px;
+        }
+
+        th {
+            background: #eff7ff;
+
+            color: #31577e;
+
+            padding: 15px;
+
+            text-align: left;
+
+            font-size: 14px;
+        }
+
+        td {
+            padding: 15px;
+
+            border-bottom: 1px solid #e2e8f0;
+
+            font-size: 14px;
+        }
+
+        tr:hover {
+            background: #f8fbff;
+        }
+
+        /* ================= STATUS ================= */
+
+        .status {
+            display: inline-block;
+
+            padding: 7px 12px;
+
+            border-radius: 20px;
+
+            background: #dcfce7;
+            color: #15803d;
+
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .low {
+            background: #fee2e2;
+            color: #b91c1c;
+        }
+
+        .medium {
+            background: #fff7ed;
+            color: #c2410c;
+        }
+
+        /* ================= INVENTORY BAR ================= */
+
+        .inventory-box {
+            width: 150px;
+        }
+
+        .inventory-number {
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .bar {
+            width: 100%;
+            height: 8px;
+
+            background: #e2e8f0;
+
+            border-radius: 10px;
+
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+
+            background: #1976d2;
+
+            border-radius: 10px;
+        }
+
+        /* ================= INFO ================= */
+
+        .info-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 25px;
+
+            margin-top: 30px;
+        }
+
+        .info-card {
+            background: white;
+
+            border: 1px solid #cfe4f8;
+
+            border-radius: 18px;
+
+            padding: 25px;
+        }
+
+        .info-card h3 {
+            margin-bottom: 10px;
+            color: #0754a0;
+        }
+
+        .info-card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 1000px) {
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 650px) {
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            .container {
+                width: 94%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+
+        <div class="logo-box">
+            AI
+        </div>
+
+        <div class="logo-text">
+            DIGITAL SALES
+        </div>
+
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="{{ url_for('home') }}">
+            Dashboard
+        </a>
+
+        <a href="{{ url_for('vehicle_page') }}">
+            Vehicles
+        </a>
+
+        <a href="{{ url_for('dealer_page') }}" class="active">
+            Dealer Details
+        </a>
+
+        <a href="{{ url_for('logout') }}">
+            Logout
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= MAIN ================= -->
+
+<div class="container">
+
+    <div class="badge">
+        ✦ VEHICLE INVENTORY
+    </div>
+
+
+    <h1>
+        Dealer <span>Vehicle Inventory</span>
+    </h1>
+
+
+    <p class="subtitle">
+
+        View available Tata Small Commercial Vehicles at each
+        dealer across Uttar Pradesh and monitor current inventory,
+        monthly sales and stock health.
+
+    </p>
+
+
+    <a href="{{ url_for('dealer_page') }}" class="back-btn">
+        ← Back to Dealer Details
+    </a>
+
+
+    <!-- ================= SUMMARY CARDS ================= -->
+
+    <div class="stats">
+
+
+        <!-- TOTAL INVENTORY -->
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Total Inventory
+            </div>
+
+            <div class="stat-value">
+
+                {{ "{:,}".format(total_inventory) }}
+
+            </div>
+
+            <div class="green">
+                Vehicles in Stock
+            </div>
+
+        </div>
+
+
+        <!-- DEALERS -->
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Total Dealers
+            </div>
+
+            <div class="stat-value">
+
+                {{ dealers|length }}
+
+            </div>
+
+            <div class="green">
+                UP Dealer Network
+            </div>
+
+        </div>
+
+
+        <!-- LOW STOCK -->
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                Low Stock Dealers
+            </div>
+
+            <div class="stat-value">
+
+                {{ low_stock_dealers|length }}
+
+            </div>
+
+            <div class="green">
+                Require Attention
+            </div>
+
+        </div>
+
+
+        <!-- VEHICLE MODELS -->
+
+        <div class="stat-card">
+
+            <div class="stat-title">
+                SCV Models
+            </div>
+
+            <div class="stat-value">
+
+                {{ vehicles|length }}
+
+            </div>
+
+            <div class="green">
+                Models Monitored
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= DEALER TABLE ================= -->
+
+    <div class="table-card">
+
+        <h2>
+            Inventory by Dealer
+        </h2>
+
+        <p class="table-description">
+
+            Current vehicle stock and sales performance of each
+            dealer in the Uttar Pradesh network.
+
+        </p>
+
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Dealer Code
+                        </th>
+
+                        <th>
+                            Dealer Name
+                        </th>
+
+                        <th>
+                            City
+                        </th>
+
+                        <th>
+                            District
+                        </th>
+
+                        <th>
+                            Primary SCV
+                        </th>
+
+                        <th>
+                            Inventory
+                        </th>
+
+                        <th>
+                            Monthly Sales
+                        </th>
+
+                        <th>
+                            Pending Orders
+                        </th>
+
+                        <th>
+                            Stock Status
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                {% for dealer in dealers %}
+
+                    {% set inventory =
+                        dealer.get("Total Inventory", 0)|float
+                    %}
+
+
+                    <tr>
+
+
+                        <!-- DEALER CODE -->
+
+                        <td>
+
+                            <strong>
+                                {{ dealer.get("Dealer Code", "") }}
+                            </strong>
+
+                        </td>
+
+
+                        <!-- DEALER NAME -->
+
+                        <td>
+
+                            {{ dealer.get("Dealer Name", "") }}
+
+                        </td>
+
+
+                        <!-- CITY -->
+
+                        <td>
+
+                            {{ dealer.get("City", "") }}
+
+                        </td>
+
+
+                        <!-- DISTRICT -->
+
+                        <td>
+
+                            {{ dealer.get("District", "") }}
+
+                        </td>
+
+
+                        <!-- VEHICLE -->
+
+                        <td>
+
+                            {{ dealer.get("Primary SCV", "") }}
+
+                        </td>
+
+
+                        <!-- INVENTORY -->
+
+                        <td>
+
+                            <div class="inventory-box">
+
+                                <div class="inventory-number">
+
+                                    {{ dealer.get("Total Inventory", 0) }}
+
+                                </div>
+
+                                <div class="bar">
+
+                                    {% set width =
+                                        (inventory / 60 * 100)
+                                    %}
+
+                                    {% if width > 100 %}
+
+                                        {% set width = 100 %}
+
+                                    {% endif %}
+
+
+                                    <div
+                                        class="bar-fill"
+                                        style="width: {{ width }}%;"
+                                    ></div>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <!-- MONTHLY SALES -->
+
+                        <td>
+
+                            <strong>
+
+                                {{ dealer.get(
+                                    "Monthly Sales Units",
+                                    0
+                                ) }}
+
+                            </strong>
+
+                        </td>
+
+
+                        <!-- PENDING ORDERS -->
+
+                        <td>
+
+                            {{ dealer.get(
+                                "Pending Orders",
+                                0
+                            ) }}
+
+                        </td>
+
+
+                        <!-- STATUS -->
+
+                        <td>
+
+                            {% if inventory < 15 %}
+
+                                <span class="status low">
+                                    Low Stock
+                                </span>
+
+                            {% elif inventory < 25 %}
+
+                                <span class="status medium">
+                                    Medium
+                                </span>
+
+                            {% else %}
+
+                                <span class="status">
+                                    Healthy
+                                </span>
+
+                            {% endif %}
+
+                        </td>
+
+
+                    </tr>
+
+
+                {% else %}
+
+                    <tr>
+
+                        <td colspan="9"
+                            style="text-align:center;padding:40px;">
+
+                            No dealer inventory data available.
+
+                        </td>
+
+                    </tr>
+
+                {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= INFORMATION ================= -->
+
+    <div class="info-grid">
+
+
+        <div class="info-card">
+
+            <h3>
+                🚘 Inventory Monitoring
+            </h3>
+
+            <p>
+
+                Monitor vehicle stock available at each dealer
+                and identify dealers that may require additional
+                vehicle allocation.
+
+            </p>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <h3>
+                📦 Stock Planning
+            </h3>
+
+            <p>
+
+                Inventory levels can be compared with monthly
+                sales and pending orders to support better
+                dealer allocation decisions.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</body>
+</html>
