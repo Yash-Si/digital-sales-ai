@@ -1,0 +1,81 @@
+Ticket ID,Dealer Code,Dealer Name,City,Created Date,Issue Category,Issue Description,Priority,Status,Assigned To,Resolution Date,SLA Status
+TKT7001,UPD020,Kanpur SCV Point,Kanpur,2026-08-06,Order Modification,Dealer support request,High,Resolved,Dealer Support,2026-08-11,Breached
+TKT7002,UPD002,Kanpur Motors,Kanpur,2026-06-26,Warranty Claim,Dealer support request,High,Closed,Dealer Support,2026-07-01,At Risk
+TKT7003,UPD012,Aligarh Motors,Aligarh,2026-07-02,Transport Issue,Dealer support request,Medium,In Progress,Dealer Support,,Breached
+TKT7004,UPD015,Mathura Motors,Mathura,2026-07-31,Billing Issue,Dealer support request,Medium,In Progress,Dealer Support,,Within SLA
+TKT7005,UPD014,Jhansi Vehicles,Jhansi,2026-08-07,Billing Issue,Dealer support request,Medium,Resolved,Dealer Support,2026-08-12,At Risk
+TKT7006,UPD007,Meerut Transport,Meerut,2026-07-07,System Access,Dealer support request,High,Resolved,Dealer Support,2026-07-12,At Risk
+TKT7007,UPD003,Agra SCV Hub,Agra,2026-06-29,System Access,Dealer support request,Low,Resolved,Dealer Support,2026-07-04,Breached
+TKT7008,UPD016,Saharanpur Auto,Saharanpur,2026-06-01,Vehicle Delivery Delay,Dealer support request,Medium,Open,Dealer Support,,At Risk
+TKT7009,UPD012,Aligarh Motors,Aligarh,2026-06-11,Inventory Mismatch,Dealer support request,High,In Progress,Dealer Support,,Within SLA
+TKT7010,UPD012,Aligarh Motors,Aligarh,2026-08-20,System Access,Dealer support request,High,Open,Dealer Support,,At Risk
+TKT7011,UPD002,Kanpur Motors,Kanpur,2026-07-21,Transport Issue,Dealer support request,Low,In Progress,Dealer Support,,Within SLA
+TKT7012,UPD018,Barabanki Motors,Barabanki,2026-08-26,Warranty Claim,Dealer support request,Low,In Progress,Dealer Support,,Breached
+TKT7013,UPD014,Jhansi Vehicles,Jhansi,2026-07-19,Vehicle Delivery Delay,Dealer support request,Low,Resolved,Dealer Support,2026-07-24,At Risk
+TKT7014,UPD005,Prayagraj Vehicles,Prayagraj,2026-06-17,Inventory Mismatch,Dealer support request,Low,Resolved,Dealer Support,2026-06-22,At Risk
+TKT7015,UPD014,Jhansi Vehicles,Jhansi,2026-08-06,Vehicle Delivery Delay,Dealer support request,High,Open,Dealer Support,,At Risk
+TKT7016,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-07-08,System Access,Dealer support request,Medium,Closed,Dealer Support,2026-07-13,At Risk
+TKT7017,UPD007,Meerut Transport,Meerut,2026-05-31,Billing Issue,Dealer support request,Low,In Progress,Dealer Support,,Breached
+TKT7018,UPD015,Mathura Motors,Mathura,2026-07-30,Order Modification,Dealer support request,Low,Open,Dealer Support,,At Risk
+TKT7019,UPD016,Saharanpur Auto,Saharanpur,2026-08-10,Order Modification,Dealer support request,High,Resolved,Dealer Support,2026-08-15,Breached
+TKT7020,UPD003,Agra SCV Hub,Agra,2026-06-15,Warranty Claim,Dealer support request,Medium,Closed,Dealer Support,2026-06-20,At Risk
+TKT7021,UPD004,Varanasi Autos,Varanasi,2026-06-04,System Access,Dealer support request,Medium,Closed,Dealer Support,2026-06-09,At Risk
+TKT7022,UPD006,Gorakhpur Motors,Gorakhpur,2026-08-18,Vehicle Delivery Delay,Dealer support request,Medium,Closed,Dealer Support,2026-08-23,At Risk
+TKT7023,UPD006,Gorakhpur Motors,Gorakhpur,2026-08-07,Warranty Claim,Dealer support request,Medium,Resolved,Dealer Support,2026-08-12,Breached
+TKT7024,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-08-04,Warranty Claim,Dealer support request,High,In Progress,Dealer Support,,Within SLA
+TKT7025,UPD004,Varanasi Autos,Varanasi,2026-07-14,Billing Issue,Dealer support request,High,Open,Dealer Support,,At Risk
+TKT7026,UPD013,Ayodhya SCV,Ayodhya,2026-06-10,Transport Issue,Dealer support request,High,Resolved,Dealer Support,2026-06-15,Within SLA
+TKT7027,UPD007,Meerut Transport,Meerut,2026-08-11,Warranty Claim,Dealer support request,High,Open,Dealer Support,,At Risk
+TKT7028,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-07-03,Warranty Claim,Dealer support request,Low,In Progress,Dealer Support,,Within SLA
+TKT7029,UPD006,Gorakhpur Motors,Gorakhpur,2026-07-12,Inventory Mismatch,Dealer support request,Low,Resolved,Dealer Support,2026-07-17,Within SLA
+TKT7030,UPD013,Ayodhya SCV,Ayodhya,2026-06-28,System Access,Dealer support request,High,In Progress,Dealer Support,,Breached
+TKT7031,UPD010,Bareilly Auto,Bareilly,2026-07-01,Billing Issue,Dealer support request,Low,In Progress,Dealer Support,,Within SLA
+TKT7032,UPD012,Aligarh Motors,Aligarh,2026-08-21,Billing Issue,Dealer support request,Medium,In Progress,Dealer Support,,Within SLA
+TKT7033,UPD005,Prayagraj Vehicles,Prayagraj,2026-07-26,Vehicle Delivery Delay,Dealer support request,Medium,In Progress,Dealer Support,,Breached
+TKT7034,UPD020,Kanpur SCV Point,Kanpur,2026-07-18,System Access,Dealer support request,High,Closed,Dealer Support,2026-07-23,At Risk
+TKT7035,UPD014,Jhansi Vehicles,Jhansi,2026-07-15,Inventory Mismatch,Dealer support request,Medium,Resolved,Dealer Support,2026-07-20,Within SLA
+TKT7036,UPD013,Ayodhya SCV,Ayodhya,2026-06-07,Billing Issue,Dealer support request,Low,Resolved,Dealer Support,2026-06-12,At Risk
+TKT7037,UPD011,Moradabad Wheels,Moradabad,2026-06-27,System Access,Dealer support request,High,Open,Dealer Support,,Breached
+TKT7038,UPD009,Ghaziabad Trucks,Ghaziabad,2026-08-09,Warranty Claim,Dealer support request,High,Closed,Dealer Support,2026-08-14,Within SLA
+TKT7039,UPD006,Gorakhpur Motors,Gorakhpur,2026-08-08,Warranty Claim,Dealer support request,Low,Closed,Dealer Support,2026-08-13,Within SLA
+TKT7040,UPD008,Noida Commercials,Noida,2026-06-14,Warranty Claim,Dealer support request,Medium,In Progress,Dealer Support,,Within SLA
+TKT7041,UPD018,Barabanki Motors,Barabanki,2026-08-25,System Access,Dealer support request,Medium,Closed,Dealer Support,2026-08-30,Within SLA
+TKT7042,UPD011,Moradabad Wheels,Moradabad,2026-07-19,Vehicle Delivery Delay,Dealer support request,Medium,In Progress,Dealer Support,,Within SLA
+TKT7043,UPD002,Kanpur Motors,Kanpur,2026-08-09,Transport Issue,Dealer support request,High,Closed,Dealer Support,2026-08-14,Breached
+TKT7044,UPD003,Agra SCV Hub,Agra,2026-07-30,Order Modification,Dealer support request,Low,Resolved,Dealer Support,2026-08-04,Breached
+TKT7045,UPD013,Ayodhya SCV,Ayodhya,2026-06-15,Billing Issue,Dealer support request,High,Open,Dealer Support,,At Risk
+TKT7046,UPD009,Ghaziabad Trucks,Ghaziabad,2026-06-12,Transport Issue,Dealer support request,High,Resolved,Dealer Support,2026-06-17,At Risk
+TKT7047,UPD014,Jhansi Vehicles,Jhansi,2026-06-16,System Access,Dealer support request,Medium,Open,Dealer Support,,At Risk
+TKT7048,UPD014,Jhansi Vehicles,Jhansi,2026-06-27,Billing Issue,Dealer support request,Medium,In Progress,Dealer Support,,Within SLA
+TKT7049,UPD004,Varanasi Autos,Varanasi,2026-07-18,Warranty Claim,Dealer support request,High,Resolved,Dealer Support,2026-07-23,At Risk
+TKT7050,UPD016,Saharanpur Auto,Saharanpur,2026-07-03,Transport Issue,Dealer support request,Medium,Closed,Dealer Support,2026-07-08,Within SLA
+TKT7051,UPD020,Kanpur SCV Point,Kanpur,2026-07-10,Inventory Mismatch,Dealer support request,Low,Resolved,Dealer Support,2026-07-15,Breached
+TKT7052,UPD007,Meerut Transport,Meerut,2026-08-14,Warranty Claim,Dealer support request,Medium,Closed,Dealer Support,2026-08-19,Breached
+TKT7053,UPD013,Ayodhya SCV,Ayodhya,2026-07-22,Billing Issue,Dealer support request,High,Resolved,Dealer Support,2026-07-27,Breached
+TKT7054,UPD018,Barabanki Motors,Barabanki,2026-06-29,Inventory Mismatch,Dealer support request,Medium,Resolved,Dealer Support,2026-07-04,Within SLA
+TKT7055,UPD010,Bareilly Auto,Bareilly,2026-07-04,System Access,Dealer support request,Medium,In Progress,Dealer Support,,Breached
+TKT7056,UPD010,Bareilly Auto,Bareilly,2026-08-26,Warranty Claim,Dealer support request,Medium,Resolved,Dealer Support,2026-08-31,At Risk
+TKT7057,UPD006,Gorakhpur Motors,Gorakhpur,2026-06-26,Billing Issue,Dealer support request,High,Resolved,Dealer Support,2026-07-01,Within SLA
+TKT7058,UPD020,Kanpur SCV Point,Kanpur,2026-08-05,Vehicle Delivery Delay,Dealer support request,High,Open,Dealer Support,,At Risk
+TKT7059,UPD005,Prayagraj Vehicles,Prayagraj,2026-06-03,Vehicle Delivery Delay,Dealer support request,Medium,Closed,Dealer Support,2026-06-08,Breached
+TKT7060,UPD010,Bareilly Auto,Bareilly,2026-06-06,System Access,Dealer support request,High,In Progress,Dealer Support,,Breached
+TKT7061,UPD019,Lucknow Commercials,Lucknow,2026-07-14,Warranty Claim,Dealer support request,Medium,Open,Dealer Support,,Within SLA
+TKT7062,UPD013,Ayodhya SCV,Ayodhya,2026-08-19,Inventory Mismatch,Dealer support request,Medium,Open,Dealer Support,,Within SLA
+TKT7063,UPD001,Auto Wheels Lucknow,Lucknow,2026-07-28,Vehicle Delivery Delay,Dealer support request,Medium,Resolved,Dealer Support,2026-08-02,At Risk
+TKT7064,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-06-11,System Access,Dealer support request,Low,Closed,Dealer Support,2026-06-16,Breached
+TKT7065,UPD019,Lucknow Commercials,Lucknow,2026-07-11,System Access,Dealer support request,High,Resolved,Dealer Support,2026-07-16,Within SLA
+TKT7066,UPD003,Agra SCV Hub,Agra,2026-08-02,Vehicle Delivery Delay,Dealer support request,Medium,Resolved,Dealer Support,2026-08-07,At Risk
+TKT7067,UPD019,Lucknow Commercials,Lucknow,2026-07-05,Order Modification,Dealer support request,High,In Progress,Dealer Support,,At Risk
+TKT7068,UPD008,Noida Commercials,Noida,2026-08-22,Transport Issue,Dealer support request,Low,Open,Dealer Support,,At Risk
+TKT7069,UPD002,Kanpur Motors,Kanpur,2026-06-25,Order Modification,Dealer support request,Low,Closed,Dealer Support,2026-06-30,Within SLA
+TKT7070,UPD019,Lucknow Commercials,Lucknow,2026-07-18,Warranty Claim,Dealer support request,High,Resolved,Dealer Support,2026-07-23,Within SLA
+TKT7071,UPD007,Meerut Transport,Meerut,2026-08-02,Order Modification,Dealer support request,Medium,Resolved,Dealer Support,2026-08-07,Within SLA
+TKT7072,UPD014,Jhansi Vehicles,Jhansi,2026-08-09,Billing Issue,Dealer support request,Low,Closed,Dealer Support,2026-08-14,Within SLA
+TKT7073,UPD007,Meerut Transport,Meerut,2026-06-22,Billing Issue,Dealer support request,Medium,Resolved,Dealer Support,2026-06-27,At Risk
+TKT7074,UPD012,Aligarh Motors,Aligarh,2026-08-20,Billing Issue,Dealer support request,High,Open,Dealer Support,,At Risk
+TKT7075,UPD019,Lucknow Commercials,Lucknow,2026-08-25,System Access,Dealer support request,Low,In Progress,Dealer Support,,Breached
+TKT7076,UPD008,Noida Commercials,Noida,2026-07-12,Transport Issue,Dealer support request,High,Closed,Dealer Support,2026-07-17,Breached
+TKT7077,UPD001,Auto Wheels Lucknow,Lucknow,2026-08-08,Vehicle Delivery Delay,Dealer support request,High,Closed,Dealer Support,2026-08-13,At Risk
+TKT7078,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-08-26,Billing Issue,Dealer support request,Low,In Progress,Dealer Support,,At Risk
+TKT7079,UPD001,Auto Wheels Lucknow,Lucknow,2026-06-20,System Access,Dealer support request,High,Closed,Dealer Support,2026-06-25,Breached
+TKT7080,UPD002,Kanpur Motors,Kanpur,2026-06-07,Inventory Mismatch,Dealer support request,High,Resolved,Dealer Support,2026-06-12,At Risk

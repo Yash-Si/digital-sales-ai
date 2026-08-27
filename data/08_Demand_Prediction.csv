@@ -1,0 +1,21 @@
+Dealer Code,Dealer Name,City,Primary SCV,Avg Monthly Sales,Current Inventory,Pending Orders,Sales Growth %,Stock Coverage Days,Predicted Next Month Demand,Recommended Allocation,Demand Level,AI Recommendation
+UPD001,Auto Wheels Lucknow,Lucknow,Ace,120,45,15,14.0,11.2,144,114,Medium,Maintain regular replenishment
+UPD002,Kanpur Motors,Kanpur,Intra V30,135,50,10,8.7,11.1,152,112,Medium,Maintain regular replenishment
+UPD003,Agra SCV Hub,Agra,Yodha,85,30,25,9.5,10.6,106,101,Medium,Maintain regular replenishment
+UPD004,Varanasi Autos,Varanasi,Winger,60,20,5,9.2,10.0,68,53,Low,Monitor demand
+UPD005,Prayagraj Vehicles,Prayagraj,Intra V10,95,40,12,5.5,12.6,106,78,Medium,Maintain regular replenishment
+UPD006,Gorakhpur Motors,Gorakhpur,Ace,110,35,8,16.2,9.5,132,105,Medium,Maintain regular replenishment
+UPD007,Meerut Transport,Meerut,Yodha,75,25,20,16.5,10.0,97,92,Low,Monitor demand
+UPD008,Noida Commercials,Noida,Intra V30,150,60,30,2.2,12.0,168,138,High,Prioritize allocation
+UPD009,Ghaziabad Trucks,Ghaziabad,Ace,140,55,18,19.5,11.8,176,139,High,Prioritize allocation
+UPD010,Bareilly Auto,Bareilly,Winger,45,15,5,13.9,10.0,54,44,Low,Monitor demand
+UPD011,Moradabad Wheels,Moradabad,Intra V10,80,28,10,7.6,10.5,91,73,Low,Monitor demand
+UPD012,Aligarh Motors,Aligarh,Ace,90,32,12,15.4,10.7,110,90,Medium,Maintain regular replenishment
+UPD013,Ayodhya SCV,Ayodhya,Intra V30,65,22,8,14.7,10.2,79,65,Low,Monitor demand
+UPD014,Jhansi Vehicles,Jhansi,Yodha,55,18,6,-1.5,9.8,57,45,Low,Monitor demand
+UPD015,Mathura Motors,Mathura,Ace,70,25,9,18.4,10.7,87,71,Low,Monitor demand
+UPD016,Saharanpur Auto,Saharanpur,Intra V10,85,30,15,18.5,10.6,108,93,Medium,Maintain regular replenishment
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Yodha,60,20,10,-1.1,10.0,64,54,Low,Monitor demand
+UPD018,Barabanki Motors,Barabanki,Ace,50,15,5,18.0,9.0,62,52,Low,Monitor demand
+UPD019,Lucknow Commercials,Lucknow,Intra V30,130,48,22,14.5,11.1,160,134,High,Prioritize allocation
+UPD020,Kanpur SCV Point,Kanpur,Winger,75,25,8,4.5,10.0,82,65,Low,Monitor demand

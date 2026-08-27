@@ -1,0 +1,121 @@
+Dealer Code,Dealer Name,City,Month,Sales Units,Sales Target,Target Achievement %,Inventory,Inventory Turnover,Order Fulfillment %,Dealer Rating,Performance Grade
+UPD001,Auto Wheels Lucknow,Lucknow,Mar-2026,182,149,122.1,390,0.47,82.8,4.9,A+
+UPD001,Auto Wheels Lucknow,Lucknow,Apr-2026,114,101,112.9,286,0.4,92.4,4.9,A+
+UPD001,Auto Wheels Lucknow,Lucknow,May-2026,112,131,85.5,308,0.36,97.7,4.8,B
+UPD001,Auto Wheels Lucknow,Lucknow,Jun-2026,199,145,137.2,170,1.17,98.9,3.6,A+
+UPD001,Auto Wheels Lucknow,Lucknow,Jul-2026,103,97,106.2,304,0.34,89.9,4.3,A
+UPD001,Auto Wheels Lucknow,Lucknow,Aug-2026,172,119,144.5,347,0.5,92.8,4.5,A+
+UPD002,Kanpur Motors,Kanpur,Mar-2026,95,145,65.5,171,0.56,85.2,4.3,C
+UPD002,Kanpur Motors,Kanpur,Apr-2026,100,177,56.5,330,0.3,75.1,3.6,C
+UPD002,Kanpur Motors,Kanpur,May-2026,136,131,103.8,357,0.38,98.2,4.0,A
+UPD002,Kanpur Motors,Kanpur,Jun-2026,106,118,89.8,277,0.38,75.3,4.5,B
+UPD002,Kanpur Motors,Kanpur,Jul-2026,172,164,104.9,238,0.72,84.2,4.5,A
+UPD002,Kanpur Motors,Kanpur,Aug-2026,68,178,38.2,224,0.3,82.8,4.7,C
+UPD003,Agra SCV Hub,Agra,Mar-2026,167,164,101.8,318,0.53,98.3,4.2,A
+UPD003,Agra SCV Hub,Agra,Apr-2026,188,155,121.3,126,1.49,77.9,4.3,A+
+UPD003,Agra SCV Hub,Agra,May-2026,135,166,81.3,324,0.42,86.8,4.2,B
+UPD003,Agra SCV Hub,Agra,Jun-2026,84,167,50.3,155,0.54,78.5,3.6,C
+UPD003,Agra SCV Hub,Agra,Jul-2026,177,129,137.2,305,0.58,96.2,4.3,A+
+UPD003,Agra SCV Hub,Agra,Aug-2026,103,102,101.0,361,0.29,89.3,4.2,A
+UPD004,Varanasi Autos,Varanasi,Mar-2026,122,100,122.0,256,0.48,85.1,4.5,A+
+UPD004,Varanasi Autos,Varanasi,Apr-2026,152,130,116.9,218,0.7,98.1,4.2,A+
+UPD004,Varanasi Autos,Varanasi,May-2026,68,107,63.6,227,0.3,87.6,4.4,C
+UPD004,Varanasi Autos,Varanasi,Jun-2026,117,163,71.8,296,0.4,80.9,4.3,C
+UPD004,Varanasi Autos,Varanasi,Jul-2026,68,101,67.3,357,0.19,90.0,3.8,C
+UPD004,Varanasi Autos,Varanasi,Aug-2026,157,110,142.7,323,0.49,76.7,4.9,A+
+UPD005,Prayagraj Vehicles,Prayagraj,Mar-2026,149,111,134.2,352,0.42,88.2,4.4,A+
+UPD005,Prayagraj Vehicles,Prayagraj,Apr-2026,132,177,74.6,315,0.42,90.8,4.6,C
+UPD005,Prayagraj Vehicles,Prayagraj,May-2026,122,105,116.2,138,0.88,75.0,4.3,A+
+UPD005,Prayagraj Vehicles,Prayagraj,Jun-2026,171,100,171.0,208,0.82,83.5,4.5,A+
+UPD005,Prayagraj Vehicles,Prayagraj,Jul-2026,81,144,56.2,328,0.25,98.8,4.6,C
+UPD005,Prayagraj Vehicles,Prayagraj,Aug-2026,186,91,204.4,262,0.71,96.1,3.8,A+
+UPD006,Gorakhpur Motors,Gorakhpur,Mar-2026,67,166,40.4,260,0.26,94.0,4.7,C
+UPD006,Gorakhpur Motors,Gorakhpur,Apr-2026,194,118,164.4,225,0.86,91.1,4.6,A+
+UPD006,Gorakhpur Motors,Gorakhpur,May-2026,131,158,82.9,249,0.53,87.6,3.7,B
+UPD006,Gorakhpur Motors,Gorakhpur,Jun-2026,170,120,141.7,170,1.0,76.9,3.7,A+
+UPD006,Gorakhpur Motors,Gorakhpur,Jul-2026,178,136,130.9,167,1.07,87.0,4.0,A+
+UPD006,Gorakhpur Motors,Gorakhpur,Aug-2026,80,158,50.6,327,0.24,97.5,4.3,C
+UPD007,Meerut Transport,Meerut,Mar-2026,160,176,90.9,191,0.84,75.6,3.8,B
+UPD007,Meerut Transport,Meerut,Apr-2026,181,105,172.4,359,0.5,77.1,3.6,A+
+UPD007,Meerut Transport,Meerut,May-2026,152,147,103.4,343,0.44,87.8,4.3,A
+UPD007,Meerut Transport,Meerut,Jun-2026,106,149,71.1,321,0.33,75.2,3.6,C
+UPD007,Meerut Transport,Meerut,Jul-2026,164,171,95.9,292,0.56,98.1,4.7,A
+UPD007,Meerut Transport,Meerut,Aug-2026,170,100,170.0,185,0.92,83.3,4.7,A+
+UPD008,Noida Commercials,Noida,Mar-2026,130,136,95.6,237,0.55,75.8,3.6,A
+UPD008,Noida Commercials,Noida,Apr-2026,131,103,127.2,179,0.73,82.8,4.7,A+
+UPD008,Noida Commercials,Noida,May-2026,111,121,91.7,131,0.85,77.0,3.8,B
+UPD008,Noida Commercials,Noida,Jun-2026,156,103,151.5,216,0.72,80.2,4.9,A+
+UPD008,Noida Commercials,Noida,Jul-2026,113,145,77.9,372,0.3,95.0,4.5,C
+UPD008,Noida Commercials,Noida,Aug-2026,133,91,146.2,284,0.47,91.8,4.4,A+
+UPD009,Ghaziabad Trucks,Ghaziabad,Mar-2026,152,172,88.4,280,0.54,93.7,4.1,B
+UPD009,Ghaziabad Trucks,Ghaziabad,Apr-2026,141,147,95.9,367,0.38,90.7,4.6,A
+UPD009,Ghaziabad Trucks,Ghaziabad,May-2026,127,145,87.6,364,0.35,80.9,3.6,B
+UPD009,Ghaziabad Trucks,Ghaziabad,Jun-2026,131,146,89.7,161,0.81,90.3,3.5,B
+UPD009,Ghaziabad Trucks,Ghaziabad,Jul-2026,76,136,55.9,159,0.48,94.4,4.4,C
+UPD009,Ghaziabad Trucks,Ghaziabad,Aug-2026,103,171,60.2,225,0.46,92.9,3.9,C
+UPD010,Bareilly Auto,Bareilly,Mar-2026,144,116,124.1,381,0.38,89.5,4.3,A+
+UPD010,Bareilly Auto,Bareilly,Apr-2026,71,172,41.3,156,0.46,95.6,3.7,C
+UPD010,Bareilly Auto,Bareilly,May-2026,72,127,56.7,255,0.28,76.8,4.3,C
+UPD010,Bareilly Auto,Bareilly,Jun-2026,160,172,93.0,307,0.52,89.5,4.2,B
+UPD010,Bareilly Auto,Bareilly,Jul-2026,86,173,49.7,366,0.23,88.9,4.4,C
+UPD010,Bareilly Auto,Bareilly,Aug-2026,193,111,173.9,224,0.86,83.7,4.2,A+
+UPD011,Moradabad Wheels,Moradabad,Mar-2026,76,92,82.6,165,0.46,85.6,4.8,B
+UPD011,Moradabad Wheels,Moradabad,Apr-2026,70,148,47.3,340,0.21,82.0,4.4,C
+UPD011,Moradabad Wheels,Moradabad,May-2026,116,141,82.3,185,0.63,98.2,4.2,B
+UPD011,Moradabad Wheels,Moradabad,Jun-2026,89,156,57.1,222,0.4,84.3,3.8,C
+UPD011,Moradabad Wheels,Moradabad,Jul-2026,190,93,204.3,373,0.51,87.5,4.8,A+
+UPD011,Moradabad Wheels,Moradabad,Aug-2026,181,177,102.3,316,0.57,78.8,4.8,A
+UPD012,Aligarh Motors,Aligarh,Mar-2026,192,173,111.0,364,0.53,76.8,4.3,A+
+UPD012,Aligarh Motors,Aligarh,Apr-2026,89,123,72.4,198,0.45,87.1,3.8,C
+UPD012,Aligarh Motors,Aligarh,May-2026,200,173,115.6,250,0.8,94.0,4.7,A+
+UPD012,Aligarh Motors,Aligarh,Jun-2026,76,101,75.2,259,0.29,99.0,4.9,C
+UPD012,Aligarh Motors,Aligarh,Jul-2026,193,121,159.5,214,0.9,85.8,3.7,A+
+UPD012,Aligarh Motors,Aligarh,Aug-2026,180,151,119.2,133,1.35,76.6,4.1,A+
+UPD013,Ayodhya SCV,Ayodhya,Mar-2026,121,117,103.4,129,0.94,76.2,4.2,A
+UPD013,Ayodhya SCV,Ayodhya,Apr-2026,65,146,44.5,240,0.27,79.1,4.1,C
+UPD013,Ayodhya SCV,Ayodhya,May-2026,103,99,104.0,181,0.57,77.6,3.7,A
+UPD013,Ayodhya SCV,Ayodhya,Jun-2026,87,114,76.3,306,0.28,77.9,4.8,C
+UPD013,Ayodhya SCV,Ayodhya,Jul-2026,198,143,138.5,321,0.62,75.2,4.5,A+
+UPD013,Ayodhya SCV,Ayodhya,Aug-2026,96,173,55.5,355,0.27,95.1,3.6,C
+UPD014,Jhansi Vehicles,Jhansi,Mar-2026,159,167,95.2,319,0.5,76.4,4.9,A
+UPD014,Jhansi Vehicles,Jhansi,Apr-2026,131,92,142.4,183,0.72,80.1,4.1,A+
+UPD014,Jhansi Vehicles,Jhansi,May-2026,116,167,69.5,346,0.34,75.3,3.9,C
+UPD014,Jhansi Vehicles,Jhansi,Jun-2026,139,179,77.7,155,0.9,89.8,4.0,C
+UPD014,Jhansi Vehicles,Jhansi,Jul-2026,118,141,83.7,187,0.63,79.4,4.4,B
+UPD014,Jhansi Vehicles,Jhansi,Aug-2026,121,118,102.5,265,0.46,89.6,4.3,A
+UPD015,Mathura Motors,Mathura,Mar-2026,155,173,89.6,385,0.4,81.2,4.0,B
+UPD015,Mathura Motors,Mathura,Apr-2026,177,154,114.9,381,0.46,97.2,4.7,A+
+UPD015,Mathura Motors,Mathura,May-2026,84,141,59.6,265,0.32,90.2,3.6,C
+UPD015,Mathura Motors,Mathura,Jun-2026,182,110,165.5,355,0.51,84.3,4.0,A+
+UPD015,Mathura Motors,Mathura,Jul-2026,168,134,125.4,150,1.12,94.6,4.7,A+
+UPD015,Mathura Motors,Mathura,Aug-2026,83,125,66.4,260,0.32,80.8,3.8,C
+UPD016,Saharanpur Auto,Saharanpur,Mar-2026,131,164,79.9,171,0.77,81.1,4.5,C
+UPD016,Saharanpur Auto,Saharanpur,Apr-2026,191,122,156.6,350,0.55,98.9,4.1,A+
+UPD016,Saharanpur Auto,Saharanpur,May-2026,176,130,135.4,347,0.51,98.7,4.0,A+
+UPD016,Saharanpur Auto,Saharanpur,Jun-2026,82,150,54.7,215,0.38,85.3,4.1,C
+UPD016,Saharanpur Auto,Saharanpur,Jul-2026,108,92,117.4,225,0.48,97.9,4.2,A+
+UPD016,Saharanpur Auto,Saharanpur,Aug-2026,65,90,72.2,207,0.31,85.9,3.6,C
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Mar-2026,122,145,84.1,192,0.64,95.8,4.8,B
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Apr-2026,83,128,64.8,383,0.22,96.0,4.1,C
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,May-2026,165,100,165.0,287,0.57,76.5,3.9,A+
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Jun-2026,94,121,77.7,141,0.67,81.1,3.9,C
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Jul-2026,185,150,123.3,265,0.7,84.6,4.4,A+
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Aug-2026,111,151,73.5,234,0.47,84.0,4.1,C
+UPD018,Barabanki Motors,Barabanki,Mar-2026,100,101,99.0,166,0.6,91.8,4.4,A
+UPD018,Barabanki Motors,Barabanki,Apr-2026,96,116,82.8,179,0.54,89.7,4.7,B
+UPD018,Barabanki Motors,Barabanki,May-2026,79,178,44.4,227,0.35,80.3,4.3,C
+UPD018,Barabanki Motors,Barabanki,Jun-2026,104,154,67.5,308,0.34,83.5,3.6,C
+UPD018,Barabanki Motors,Barabanki,Jul-2026,186,152,122.4,300,0.62,94.5,3.7,A+
+UPD018,Barabanki Motors,Barabanki,Aug-2026,93,126,73.8,242,0.38,92.3,4.9,C
+UPD019,Lucknow Commercials,Lucknow,Mar-2026,155,115,134.8,285,0.54,94.0,4.2,A+
+UPD019,Lucknow Commercials,Lucknow,Apr-2026,172,120,143.3,361,0.48,87.2,4.6,A+
+UPD019,Lucknow Commercials,Lucknow,May-2026,177,98,180.6,228,0.78,77.8,3.8,A+
+UPD019,Lucknow Commercials,Lucknow,Jun-2026,69,137,50.4,182,0.38,86.5,3.8,C
+UPD019,Lucknow Commercials,Lucknow,Jul-2026,139,156,89.1,279,0.5,85.6,4.3,B
+UPD019,Lucknow Commercials,Lucknow,Aug-2026,128,146,87.7,167,0.77,95.0,4.7,B
+UPD020,Kanpur SCV Point,Kanpur,Mar-2026,69,130,53.1,224,0.31,77.5,4.6,C
+UPD020,Kanpur SCV Point,Kanpur,Apr-2026,123,150,82.0,384,0.32,86.8,4.4,B
+UPD020,Kanpur SCV Point,Kanpur,May-2026,117,179,65.4,219,0.53,89.9,3.5,C
+UPD020,Kanpur SCV Point,Kanpur,Jun-2026,156,176,88.6,302,0.52,79.6,4.8,B
+UPD020,Kanpur SCV Point,Kanpur,Jul-2026,174,153,113.7,255,0.68,90.2,4.6,A+
+UPD020,Kanpur SCV Point,Kanpur,Aug-2026,81,166,48.8,256,0.32,76.0,4.8,C

@@ -1,0 +1,81 @@
+Dispatch ID,Order ID,Dealer Code,Dealer Name,City,Model,Ordered Qty,Allocated Qty,Dispatched Qty,Delivered Qty,Allocation Status,Dispatch Status,Dispatch Date,Expected Delivery
+DSP5001,ORD1001,UPD013,Ayodhya SCV,Ayodhya,Intra V30,15,7,7,3,Allocated,Dispatched,2026-08-29,2026-09-09
+DSP5002,ORD1002,UPD020,Kanpur SCV Point,Kanpur,Winger,26,26,26,19,Allocated,Dispatched,2026-08-27,2026-09-07
+DSP5003,ORD1003,UPD017,Muzaffarnagar Hub,Muzaffarnagar,Yodha,17,7,1,0,Allocated,Dispatched,2026-05-29,2026-06-09
+DSP5004,ORD1004,UPD018,Barabanki Motors,Barabanki,Intra V30,6,6,6,6,Allocated,Delivered,2026-06-19,2026-06-30
+DSP5005,ORD1005,UPD020,Kanpur SCV Point,Kanpur,Winger,9,9,8,0,Allocated,Dispatched,2026-06-26,2026-07-07
+DSP5006,ORD1006,UPD001,Auto Wheels Lucknow,Lucknow,Winger,29,29,29,1,Allocated,Dispatched,2026-06-20,2026-07-01
+DSP5007,ORD1007,UPD007,Meerut Transport,Meerut,Intra V10,7,7,7,7,Allocated,Delivered,2026-07-11,2026-07-22
+DSP5008,ORD1008,UPD016,Saharanpur Auto,Saharanpur,Winger,28,7,0,0,Allocated,Pending,,2026-08-01
+DSP5009,ORD1009,UPD017,Muzaffarnagar Hub,Muzaffarnagar,Winger,18,15,13,3,Allocated,Dispatched,2026-07-12,2026-07-23
+DSP5010,ORD1010,UPD007,Meerut Transport,Meerut,Yodha,8,4,4,2,Allocated,Dispatched,2026-05-27,2026-06-07
+DSP5011,ORD1011,UPD005,Prayagraj Vehicles,Prayagraj,Intra V30,27,3,0,0,Allocated,Pending,,2026-08-26
+DSP5012,ORD1012,UPD014,Jhansi Vehicles,Jhansi,Winger,22,22,22,22,Allocated,Delivered,2026-06-29,2026-07-10
+DSP5013,ORD1013,UPD014,Jhansi Vehicles,Jhansi,Winger,9,1,0,0,Allocated,Pending,,2026-06-11
+DSP5014,ORD1014,UPD009,Ghaziabad Trucks,Ghaziabad,Ace,18,18,18,0,Allocated,Dispatched,2026-05-31,2026-06-11
+DSP5015,ORD1015,UPD002,Kanpur Motors,Kanpur,Ace,22,22,22,22,Allocated,Delivered,2026-05-27,2026-06-07
+DSP5016,ORD1016,UPD003,Agra SCV Hub,Agra,Intra V30,29,5,0,0,Allocated,Pending,,2026-08-19
+DSP5017,ORD1017,UPD016,Saharanpur Auto,Saharanpur,Winger,22,22,22,22,Allocated,Delivered,2026-06-21,2026-07-02
+DSP5018,ORD1018,UPD016,Saharanpur Auto,Saharanpur,Yodha,26,26,26,7,Allocated,Dispatched,2026-07-06,2026-07-17
+DSP5019,ORD1019,UPD004,Varanasi Autos,Varanasi,Ace,19,19,8,7,Allocated,Dispatched,2026-06-30,2026-07-11
+DSP5020,ORD1020,UPD007,Meerut Transport,Meerut,Winger,24,18,16,7,Allocated,Dispatched,2026-05-28,2026-06-08
+DSP5021,ORD1021,UPD011,Moradabad Wheels,Moradabad,Intra V30,27,25,15,4,Allocated,Dispatched,2026-06-25,2026-07-06
+DSP5022,ORD1022,UPD010,Bareilly Auto,Bareilly,Intra V10,24,24,24,7,Allocated,Dispatched,2026-07-14,2026-07-25
+DSP5023,ORD1023,UPD004,Varanasi Autos,Varanasi,Winger,16,16,5,3,Allocated,Dispatched,2026-08-02,2026-08-13
+DSP5024,ORD1024,UPD003,Agra SCV Hub,Agra,Intra V30,20,7,1,1,Allocated,Delivered,2026-08-22,2026-09-02
+DSP5025,ORD1025,UPD002,Kanpur Motors,Kanpur,Ace,6,6,6,6,Allocated,Delivered,2026-08-11,2026-08-22
+DSP5026,ORD1026,UPD014,Jhansi Vehicles,Jhansi,Intra V30,6,1,1,0,Allocated,Dispatched,2026-07-06,2026-07-17
+DSP5027,ORD1027,UPD017,Muzaffarnagar Hub,Muzaffarnagar,Yodha,20,20,20,10,Allocated,Dispatched,2026-06-05,2026-06-16
+DSP5028,ORD1028,UPD001,Auto Wheels Lucknow,Lucknow,Ace,29,29,29,29,Allocated,Delivered,2026-07-10,2026-07-21
+DSP5029,ORD1029,UPD019,Lucknow Commercials,Lucknow,Intra V10,17,14,14,8,Allocated,Dispatched,2026-07-24,2026-08-04
+DSP5030,ORD1030,UPD008,Noida Commercials,Noida,Ace,15,15,0,0,Allocated,Pending,,2026-06-08
+DSP5031,ORD1031,UPD003,Agra SCV Hub,Agra,Winger,8,8,8,6,Allocated,Dispatched,2026-07-01,2026-07-12
+DSP5032,ORD1032,UPD006,Gorakhpur Motors,Gorakhpur,Intra V10,9,8,3,2,Allocated,Dispatched,2026-06-18,2026-06-29
+DSP5033,ORD1033,UPD005,Prayagraj Vehicles,Prayagraj,Intra V30,24,24,23,23,Allocated,Delivered,2026-05-23,2026-06-03
+DSP5034,ORD1034,UPD020,Kanpur SCV Point,Kanpur,Intra V10,25,25,25,25,Allocated,Delivered,2026-05-22,2026-06-02
+DSP5035,ORD1035,UPD011,Moradabad Wheels,Moradabad,Intra V10,7,1,1,0,Allocated,Dispatched,2026-07-28,2026-08-08
+DSP5036,ORD1036,UPD004,Varanasi Autos,Varanasi,Intra V10,10,10,2,1,Allocated,Dispatched,2026-06-26,2026-07-07
+DSP5037,ORD1037,UPD019,Lucknow Commercials,Lucknow,Ace,6,0,0,0,Awaiting Allocation,Pending,,2026-08-20
+DSP5038,ORD1038,UPD018,Barabanki Motors,Barabanki,Ace,29,29,9,1,Allocated,Dispatched,2026-07-31,2026-08-11
+DSP5039,ORD1039,UPD001,Auto Wheels Lucknow,Lucknow,Intra V30,8,5,1,0,Allocated,Dispatched,2026-06-09,2026-06-20
+DSP5040,ORD1040,UPD013,Ayodhya SCV,Ayodhya,Intra V30,9,9,9,1,Allocated,Dispatched,2026-05-22,2026-06-02
+DSP5041,ORD1041,UPD013,Ayodhya SCV,Ayodhya,Winger,13,13,13,1,Allocated,Dispatched,2026-06-10,2026-06-21
+DSP5042,ORD1042,UPD013,Ayodhya SCV,Ayodhya,Intra V30,24,0,0,0,Awaiting Allocation,Pending,,2026-07-15
+DSP5043,ORD1043,UPD020,Kanpur SCV Point,Kanpur,Ace,9,9,5,0,Allocated,Dispatched,2026-06-17,2026-06-28
+DSP5044,ORD1044,UPD006,Gorakhpur Motors,Gorakhpur,Intra V30,28,11,2,0,Allocated,Dispatched,2026-05-24,2026-06-04
+DSP5045,ORD1045,UPD015,Mathura Motors,Mathura,Intra V10,13,8,4,2,Allocated,Dispatched,2026-07-03,2026-07-14
+DSP5046,ORD1046,UPD017,Muzaffarnagar Hub,Muzaffarnagar,Yodha,19,19,15,5,Allocated,Dispatched,2026-06-08,2026-06-19
+DSP5047,ORD1047,UPD010,Bareilly Auto,Bareilly,Yodha,12,12,12,10,Allocated,Dispatched,2026-07-29,2026-08-09
+DSP5048,ORD1048,UPD017,Muzaffarnagar Hub,Muzaffarnagar,Intra V10,21,21,21,21,Allocated,Delivered,2026-08-12,2026-08-23
+DSP5049,ORD1049,UPD006,Gorakhpur Motors,Gorakhpur,Ace,21,21,4,0,Allocated,Dispatched,2026-06-18,2026-06-29
+DSP5050,ORD1050,UPD020,Kanpur SCV Point,Kanpur,Intra V10,29,29,3,3,Allocated,Delivered,2026-07-05,2026-07-16
+DSP5051,ORD1051,UPD016,Saharanpur Auto,Saharanpur,Ace,21,21,10,9,Allocated,Dispatched,2026-08-28,2026-09-08
+DSP5052,ORD1052,UPD018,Barabanki Motors,Barabanki,Winger,14,2,2,1,Allocated,Dispatched,2026-06-28,2026-07-09
+DSP5053,ORD1053,UPD007,Meerut Transport,Meerut,Intra V30,14,14,14,14,Allocated,Delivered,2026-08-05,2026-08-16
+DSP5054,ORD1054,UPD009,Ghaziabad Trucks,Ghaziabad,Yodha,8,8,8,8,Allocated,Delivered,2026-07-20,2026-07-31
+DSP5055,ORD1055,UPD019,Lucknow Commercials,Lucknow,Winger,27,27,0,0,Allocated,Pending,,2026-06-22
+DSP5056,ORD1056,UPD015,Mathura Motors,Mathura,Intra V10,8,8,1,1,Allocated,Delivered,2026-07-12,2026-07-23
+DSP5057,ORD1057,UPD015,Mathura Motors,Mathura,Intra V10,5,5,5,5,Allocated,Delivered,2026-08-24,2026-09-04
+DSP5058,ORD1058,UPD013,Ayodhya SCV,Ayodhya,Ace,22,22,22,22,Allocated,Delivered,2026-07-09,2026-07-20
+DSP5059,ORD1059,UPD002,Kanpur Motors,Kanpur,Winger,23,23,23,23,Allocated,Delivered,2026-08-10,2026-08-21
+DSP5060,ORD1060,UPD007,Meerut Transport,Meerut,Intra V10,15,15,11,8,Allocated,Dispatched,2026-06-11,2026-06-22
+DSP5061,ORD1061,UPD020,Kanpur SCV Point,Kanpur,Intra V10,10,10,8,2,Allocated,Dispatched,2026-08-17,2026-08-28
+DSP5062,ORD1062,UPD003,Agra SCV Hub,Agra,Yodha,30,10,2,0,Allocated,Dispatched,2026-06-29,2026-07-10
+DSP5063,ORD1063,UPD016,Saharanpur Auto,Saharanpur,Yodha,19,19,19,19,Allocated,Delivered,2026-07-24,2026-08-04
+DSP5064,ORD1064,UPD005,Prayagraj Vehicles,Prayagraj,Winger,9,8,0,0,Allocated,Pending,,2026-06-15
+DSP5065,ORD1065,UPD018,Barabanki Motors,Barabanki,Yodha,18,18,7,1,Allocated,Dispatched,2026-06-10,2026-06-21
+DSP5066,ORD1066,UPD019,Lucknow Commercials,Lucknow,Intra V10,11,11,11,11,Allocated,Delivered,2026-06-18,2026-06-29
+DSP5067,ORD1067,UPD016,Saharanpur Auto,Saharanpur,Ace,25,25,20,2,Allocated,Dispatched,2026-06-06,2026-06-17
+DSP5068,ORD1068,UPD012,Aligarh Motors,Aligarh,Winger,24,24,17,3,Allocated,Dispatched,2026-07-22,2026-08-02
+DSP5069,ORD1069,UPD003,Agra SCV Hub,Agra,Ace,28,28,25,21,Allocated,Dispatched,2026-06-29,2026-07-10
+DSP5070,ORD1070,UPD013,Ayodhya SCV,Ayodhya,Ace,21,21,21,1,Allocated,Dispatched,2026-07-20,2026-07-31
+DSP5071,ORD1071,UPD016,Saharanpur Auto,Saharanpur,Winger,23,23,23,23,Allocated,Delivered,2026-06-14,2026-06-25
+DSP5072,ORD1072,UPD020,Kanpur SCV Point,Kanpur,Intra V10,22,22,22,2,Allocated,Dispatched,2026-06-17,2026-06-28
+DSP5073,ORD1073,UPD008,Noida Commercials,Noida,Winger,15,7,1,1,Allocated,Delivered,2026-07-15,2026-07-26
+DSP5074,ORD1074,UPD002,Kanpur Motors,Kanpur,Yodha,16,16,16,16,Allocated,Delivered,2026-08-07,2026-08-18
+DSP5075,ORD1075,UPD011,Moradabad Wheels,Moradabad,Winger,26,26,26,26,Allocated,Delivered,2026-08-15,2026-08-26
+DSP5076,ORD1076,UPD002,Kanpur Motors,Kanpur,Intra V30,9,9,9,4,Allocated,Dispatched,2026-05-29,2026-06-09
+DSP5077,ORD1077,UPD014,Jhansi Vehicles,Jhansi,Yodha,18,2,1,0,Allocated,Dispatched,2026-06-08,2026-06-19
+DSP5078,ORD1078,UPD012,Aligarh Motors,Aligarh,Intra V30,8,8,2,1,Allocated,Dispatched,2026-08-22,2026-09-02
+DSP5079,ORD1079,UPD010,Bareilly Auto,Bareilly,Winger,5,5,5,5,Allocated,Delivered,2026-07-02,2026-07-13
+DSP5080,ORD1080,UPD003,Agra SCV Hub,Agra,Intra V10,6,6,6,3,Allocated,Dispatched,2026-07-08,2026-07-19

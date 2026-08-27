@@ -1,0 +1,101 @@
+Dealer Code,Dealer Name,City,Model,Opening Stock,Received,Sold,Allocated,Available Stock,Low Stock,Inventory Status,Last Updated
+UPD001,Auto Wheels Lucknow,Lucknow,Ace,50,13,12,3,48,No,Healthy,2026-08-27
+UPD001,Auto Wheels Lucknow,Lucknow,Intra V10,24,7,11,8,12,Yes,Low Stock,2026-08-27
+UPD001,Auto Wheels Lucknow,Lucknow,Intra V30,41,13,14,6,34,No,Healthy,2026-08-27
+UPD001,Auto Wheels Lucknow,Lucknow,Winger,31,12,10,7,26,No,Healthy,2026-08-27
+UPD001,Auto Wheels Lucknow,Lucknow,Yodha,24,25,21,10,18,No,Healthy,2026-08-27
+UPD002,Kanpur Motors,Kanpur,Ace,25,24,16,6,27,No,Healthy,2026-08-27
+UPD002,Kanpur Motors,Kanpur,Intra V10,23,19,14,0,28,No,Healthy,2026-08-27
+UPD002,Kanpur Motors,Kanpur,Intra V30,50,13,7,9,47,No,Healthy,2026-08-27
+UPD002,Kanpur Motors,Kanpur,Winger,41,24,10,8,47,No,Healthy,2026-08-27
+UPD002,Kanpur Motors,Kanpur,Yodha,29,8,15,4,18,No,Healthy,2026-08-27
+UPD003,Agra SCV Hub,Agra,Ace,22,21,5,2,36,No,Healthy,2026-08-27
+UPD003,Agra SCV Hub,Agra,Intra V10,49,9,11,8,39,No,Healthy,2026-08-27
+UPD003,Agra SCV Hub,Agra,Intra V30,23,10,3,7,23,No,Healthy,2026-08-27
+UPD003,Agra SCV Hub,Agra,Winger,29,16,21,9,15,No,Healthy,2026-08-27
+UPD003,Agra SCV Hub,Agra,Yodha,46,7,12,7,34,No,Healthy,2026-08-27
+UPD004,Varanasi Autos,Varanasi,Ace,49,16,3,5,57,No,Healthy,2026-08-27
+UPD004,Varanasi Autos,Varanasi,Intra V10,30,13,8,7,28,No,Healthy,2026-08-27
+UPD004,Varanasi Autos,Varanasi,Intra V30,42,21,4,8,51,No,Healthy,2026-08-27
+UPD004,Varanasi Autos,Varanasi,Winger,35,10,9,7,29,No,Healthy,2026-08-27
+UPD004,Varanasi Autos,Varanasi,Yodha,55,7,13,5,44,No,Healthy,2026-08-27
+UPD005,Prayagraj Vehicles,Prayagraj,Ace,23,17,13,10,17,No,Healthy,2026-08-27
+UPD005,Prayagraj Vehicles,Prayagraj,Intra V10,27,14,11,8,22,No,Healthy,2026-08-27
+UPD005,Prayagraj Vehicles,Prayagraj,Intra V30,25,14,17,7,15,No,Healthy,2026-08-27
+UPD005,Prayagraj Vehicles,Prayagraj,Winger,38,21,6,9,44,No,Healthy,2026-08-27
+UPD005,Prayagraj Vehicles,Prayagraj,Yodha,21,14,9,7,19,No,Healthy,2026-08-27
+UPD006,Gorakhpur Motors,Gorakhpur,Ace,55,22,6,0,71,No,Healthy,2026-08-27
+UPD006,Gorakhpur Motors,Gorakhpur,Intra V10,57,6,14,3,46,No,Healthy,2026-08-27
+UPD006,Gorakhpur Motors,Gorakhpur,Intra V30,38,24,6,0,56,No,Healthy,2026-08-27
+UPD006,Gorakhpur Motors,Gorakhpur,Winger,55,18,16,7,50,No,Healthy,2026-08-27
+UPD006,Gorakhpur Motors,Gorakhpur,Yodha,20,10,14,0,16,No,Healthy,2026-08-27
+UPD007,Meerut Transport,Meerut,Ace,59,11,10,6,54,No,Healthy,2026-08-27
+UPD007,Meerut Transport,Meerut,Intra V10,32,15,15,1,31,No,Healthy,2026-08-27
+UPD007,Meerut Transport,Meerut,Intra V30,42,6,8,1,39,No,Healthy,2026-08-27
+UPD007,Meerut Transport,Meerut,Winger,25,14,10,2,27,No,Healthy,2026-08-27
+UPD007,Meerut Transport,Meerut,Yodha,49,24,18,1,54,No,Healthy,2026-08-27
+UPD008,Noida Commercials,Noida,Ace,34,24,14,4,40,No,Healthy,2026-08-27
+UPD008,Noida Commercials,Noida,Intra V10,21,20,8,4,29,No,Healthy,2026-08-27
+UPD008,Noida Commercials,Noida,Intra V30,54,19,9,6,58,No,Healthy,2026-08-27
+UPD008,Noida Commercials,Noida,Winger,39,11,19,2,29,No,Healthy,2026-08-27
+UPD008,Noida Commercials,Noida,Yodha,41,23,4,3,57,No,Healthy,2026-08-27
+UPD009,Ghaziabad Trucks,Ghaziabad,Ace,27,20,22,9,16,No,Healthy,2026-08-27
+UPD009,Ghaziabad Trucks,Ghaziabad,Intra V10,58,7,10,6,49,No,Healthy,2026-08-27
+UPD009,Ghaziabad Trucks,Ghaziabad,Intra V30,40,14,4,2,48,No,Healthy,2026-08-27
+UPD009,Ghaziabad Trucks,Ghaziabad,Winger,26,17,5,5,33,No,Healthy,2026-08-27
+UPD009,Ghaziabad Trucks,Ghaziabad,Yodha,33,10,20,0,23,No,Healthy,2026-08-27
+UPD010,Bareilly Auto,Bareilly,Ace,31,19,4,9,37,No,Healthy,2026-08-27
+UPD010,Bareilly Auto,Bareilly,Intra V10,58,21,17,9,53,No,Healthy,2026-08-27
+UPD010,Bareilly Auto,Bareilly,Intra V30,23,12,11,8,16,No,Healthy,2026-08-27
+UPD010,Bareilly Auto,Bareilly,Winger,32,8,20,9,11,Yes,Low Stock,2026-08-27
+UPD010,Bareilly Auto,Bareilly,Yodha,54,19,14,5,54,No,Healthy,2026-08-27
+UPD011,Moradabad Wheels,Moradabad,Ace,60,21,9,6,66,No,Healthy,2026-08-27
+UPD011,Moradabad Wheels,Moradabad,Intra V10,32,10,3,5,34,No,Healthy,2026-08-27
+UPD011,Moradabad Wheels,Moradabad,Intra V30,35,21,9,5,42,No,Healthy,2026-08-27
+UPD011,Moradabad Wheels,Moradabad,Winger,44,20,13,1,50,No,Healthy,2026-08-27
+UPD011,Moradabad Wheels,Moradabad,Yodha,35,24,5,9,45,No,Healthy,2026-08-27
+UPD012,Aligarh Motors,Aligarh,Ace,23,25,7,0,41,No,Healthy,2026-08-27
+UPD012,Aligarh Motors,Aligarh,Intra V10,58,20,20,1,57,No,Healthy,2026-08-27
+UPD012,Aligarh Motors,Aligarh,Intra V30,48,8,7,4,45,No,Healthy,2026-08-27
+UPD012,Aligarh Motors,Aligarh,Winger,56,20,13,8,55,No,Healthy,2026-08-27
+UPD012,Aligarh Motors,Aligarh,Yodha,54,17,13,9,49,No,Healthy,2026-08-27
+UPD013,Ayodhya SCV,Ayodhya,Ace,24,20,14,5,25,No,Healthy,2026-08-27
+UPD013,Ayodhya SCV,Ayodhya,Intra V10,50,14,18,3,43,No,Healthy,2026-08-27
+UPD013,Ayodhya SCV,Ayodhya,Intra V30,59,25,10,8,66,No,Healthy,2026-08-27
+UPD013,Ayodhya SCV,Ayodhya,Winger,59,22,10,3,68,No,Healthy,2026-08-27
+UPD013,Ayodhya SCV,Ayodhya,Yodha,42,8,12,4,34,No,Healthy,2026-08-27
+UPD014,Jhansi Vehicles,Jhansi,Ace,30,17,18,4,25,No,Healthy,2026-08-27
+UPD014,Jhansi Vehicles,Jhansi,Intra V10,46,13,3,2,54,No,Healthy,2026-08-27
+UPD014,Jhansi Vehicles,Jhansi,Intra V30,27,21,17,8,23,No,Healthy,2026-08-27
+UPD014,Jhansi Vehicles,Jhansi,Winger,22,6,17,3,8,Yes,Low Stock,2026-08-27
+UPD014,Jhansi Vehicles,Jhansi,Yodha,36,8,6,2,36,No,Healthy,2026-08-27
+UPD015,Mathura Motors,Mathura,Ace,35,14,20,9,20,No,Healthy,2026-08-27
+UPD015,Mathura Motors,Mathura,Intra V10,47,24,11,4,56,No,Healthy,2026-08-27
+UPD015,Mathura Motors,Mathura,Intra V30,54,6,8,10,42,No,Healthy,2026-08-27
+UPD015,Mathura Motors,Mathura,Winger,23,19,6,1,35,No,Healthy,2026-08-27
+UPD015,Mathura Motors,Mathura,Yodha,35,22,13,10,34,No,Healthy,2026-08-27
+UPD016,Saharanpur Auto,Saharanpur,Ace,60,9,6,0,63,No,Healthy,2026-08-27
+UPD016,Saharanpur Auto,Saharanpur,Intra V10,34,5,20,4,15,No,Healthy,2026-08-27
+UPD016,Saharanpur Auto,Saharanpur,Intra V30,51,15,3,6,57,No,Healthy,2026-08-27
+UPD016,Saharanpur Auto,Saharanpur,Winger,60,7,20,0,47,No,Healthy,2026-08-27
+UPD016,Saharanpur Auto,Saharanpur,Yodha,43,14,6,1,50,No,Healthy,2026-08-27
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Ace,31,24,7,2,46,No,Healthy,2026-08-27
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Intra V10,21,22,12,7,24,No,Healthy,2026-08-27
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Intra V30,22,16,21,1,16,No,Healthy,2026-08-27
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Winger,51,25,7,5,64,No,Healthy,2026-08-27
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Yodha,49,15,11,3,50,No,Healthy,2026-08-27
+UPD018,Barabanki Motors,Barabanki,Ace,57,15,11,3,58,No,Healthy,2026-08-27
+UPD018,Barabanki Motors,Barabanki,Intra V10,46,21,17,8,42,No,Healthy,2026-08-27
+UPD018,Barabanki Motors,Barabanki,Intra V30,28,7,16,10,9,Yes,Low Stock,2026-08-27
+UPD018,Barabanki Motors,Barabanki,Winger,47,17,21,6,37,No,Healthy,2026-08-27
+UPD018,Barabanki Motors,Barabanki,Yodha,41,18,16,2,41,No,Healthy,2026-08-27
+UPD019,Lucknow Commercials,Lucknow,Ace,24,8,7,10,15,No,Healthy,2026-08-27
+UPD019,Lucknow Commercials,Lucknow,Intra V10,47,11,7,4,47,No,Healthy,2026-08-27
+UPD019,Lucknow Commercials,Lucknow,Intra V30,51,21,15,5,52,No,Healthy,2026-08-27
+UPD019,Lucknow Commercials,Lucknow,Winger,31,13,13,1,30,No,Healthy,2026-08-27
+UPD019,Lucknow Commercials,Lucknow,Yodha,26,7,18,2,13,Yes,Low Stock,2026-08-27
+UPD020,Kanpur SCV Point,Kanpur,Ace,46,5,19,8,24,No,Healthy,2026-08-27
+UPD020,Kanpur SCV Point,Kanpur,Intra V10,20,5,8,4,13,Yes,Low Stock,2026-08-27
+UPD020,Kanpur SCV Point,Kanpur,Intra V30,52,20,3,4,65,No,Healthy,2026-08-27
+UPD020,Kanpur SCV Point,Kanpur,Winger,50,8,18,8,32,No,Healthy,2026-08-27
+UPD020,Kanpur SCV Point,Kanpur,Yodha,46,22,15,9,44,No,Healthy,2026-08-27

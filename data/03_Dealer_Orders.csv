@@ -1,0 +1,81 @@
+Order ID,Dealer Code,Dealer Name,City,Order Date,Model,Quantity,Approved Quantity,Order Status,Priority,Expected Delivery,Remarks
+ORD1001,UPD013,Ayodhya SCV,Ayodhya,2026-08-26,Intra V30,15,7,Partially Approved,Low,2026-09-09,Regular replenishment
+ORD1002,UPD020,Kanpur SCV Point,Kanpur,2026-08-24,Winger,26,26,Dispatched,Low,2026-09-07,Regular replenishment
+ORD1003,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-05-26,Yodha,17,7,Pending,Medium,2026-06-09,Regular replenishment
+ORD1004,UPD018,Barabanki Motors,Barabanki,2026-06-16,Intra V30,6,6,Delivered,Low,2026-06-30,Regular replenishment
+ORD1005,UPD020,Kanpur SCV Point,Kanpur,2026-06-23,Winger,9,9,Approved,Low,2026-07-07,Regular replenishment
+ORD1006,UPD001,Auto Wheels Lucknow,Lucknow,2026-06-17,Winger,29,29,Dispatched,Medium,2026-07-01,Regular replenishment
+ORD1007,UPD007,Meerut Transport,Meerut,2026-07-08,Intra V10,7,7,Delivered,Low,2026-07-22,Regular replenishment
+ORD1008,UPD016,Saharanpur Auto,Saharanpur,2026-07-18,Winger,28,7,Partially Approved,High,2026-08-01,Regular replenishment
+ORD1009,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-07-09,Winger,18,15,Pending,High,2026-07-23,Regular replenishment
+ORD1010,UPD007,Meerut Transport,Meerut,2026-05-24,Yodha,8,4,Partially Approved,High,2026-06-07,Regular replenishment
+ORD1011,UPD005,Prayagraj Vehicles,Prayagraj,2026-08-12,Intra V30,27,3,Pending,Medium,2026-08-26,Regular replenishment
+ORD1012,UPD014,Jhansi Vehicles,Jhansi,2026-06-26,Winger,22,22,Delivered,Low,2026-07-10,Regular replenishment
+ORD1013,UPD014,Jhansi Vehicles,Jhansi,2026-05-28,Winger,9,1,Partially Approved,High,2026-06-11,Regular replenishment
+ORD1014,UPD009,Ghaziabad Trucks,Ghaziabad,2026-05-28,Ace,18,18,Dispatched,High,2026-06-11,Regular replenishment
+ORD1015,UPD002,Kanpur Motors,Kanpur,2026-05-24,Ace,22,22,Dispatched,Medium,2026-06-07,Regular replenishment
+ORD1016,UPD003,Agra SCV Hub,Agra,2026-08-05,Intra V30,29,5,Partially Approved,High,2026-08-19,Regular replenishment
+ORD1017,UPD016,Saharanpur Auto,Saharanpur,2026-06-18,Winger,22,22,Delivered,High,2026-07-02,Regular replenishment
+ORD1018,UPD016,Saharanpur Auto,Saharanpur,2026-07-03,Yodha,26,26,Dispatched,High,2026-07-17,Regular replenishment
+ORD1019,UPD004,Varanasi Autos,Varanasi,2026-06-27,Ace,19,19,Approved,Medium,2026-07-11,Regular replenishment
+ORD1020,UPD007,Meerut Transport,Meerut,2026-05-25,Winger,24,18,Pending,High,2026-06-08,Regular replenishment
+ORD1021,UPD011,Moradabad Wheels,Moradabad,2026-06-22,Intra V30,27,25,Pending,High,2026-07-06,Regular replenishment
+ORD1022,UPD010,Bareilly Auto,Bareilly,2026-07-11,Intra V10,24,24,Dispatched,Medium,2026-07-25,Regular replenishment
+ORD1023,UPD004,Varanasi Autos,Varanasi,2026-07-30,Winger,16,16,Approved,Low,2026-08-13,Regular replenishment
+ORD1024,UPD003,Agra SCV Hub,Agra,2026-08-19,Intra V30,20,7,Pending,Medium,2026-09-02,Regular replenishment
+ORD1025,UPD002,Kanpur Motors,Kanpur,2026-08-08,Ace,6,6,Dispatched,Medium,2026-08-22,Regular replenishment
+ORD1026,UPD014,Jhansi Vehicles,Jhansi,2026-07-03,Intra V30,6,1,Pending,Medium,2026-07-17,Regular replenishment
+ORD1027,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-06-02,Yodha,20,20,Dispatched,High,2026-06-16,Regular replenishment
+ORD1028,UPD001,Auto Wheels Lucknow,Lucknow,2026-07-07,Ace,29,29,Delivered,Medium,2026-07-21,Regular replenishment
+ORD1029,UPD019,Lucknow Commercials,Lucknow,2026-07-21,Intra V10,17,14,Pending,High,2026-08-04,Regular replenishment
+ORD1030,UPD008,Noida Commercials,Noida,2026-05-25,Ace,15,15,Pending,Medium,2026-06-08,Regular replenishment
+ORD1031,UPD003,Agra SCV Hub,Agra,2026-06-28,Winger,8,8,Dispatched,Low,2026-07-12,Regular replenishment
+ORD1032,UPD006,Gorakhpur Motors,Gorakhpur,2026-06-15,Intra V10,9,8,Pending,Low,2026-06-29,Regular replenishment
+ORD1033,UPD005,Prayagraj Vehicles,Prayagraj,2026-05-20,Intra V30,24,24,Approved,High,2026-06-03,Regular replenishment
+ORD1034,UPD020,Kanpur SCV Point,Kanpur,2026-05-19,Intra V10,25,25,Delivered,Low,2026-06-02,Regular replenishment
+ORD1035,UPD011,Moradabad Wheels,Moradabad,2026-07-25,Intra V10,7,1,Pending,Low,2026-08-08,Regular replenishment
+ORD1036,UPD004,Varanasi Autos,Varanasi,2026-06-23,Intra V10,10,10,Approved,Medium,2026-07-07,Regular replenishment
+ORD1037,UPD019,Lucknow Commercials,Lucknow,2026-08-06,Ace,6,0,Partially Approved,Low,2026-08-20,Regular replenishment
+ORD1038,UPD018,Barabanki Motors,Barabanki,2026-07-28,Ace,29,29,Approved,Medium,2026-08-11,Regular replenishment
+ORD1039,UPD001,Auto Wheels Lucknow,Lucknow,2026-06-06,Intra V30,8,5,Pending,Medium,2026-06-20,Regular replenishment
+ORD1040,UPD013,Ayodhya SCV,Ayodhya,2026-05-19,Intra V30,9,9,Dispatched,Medium,2026-06-02,Regular replenishment
+ORD1041,UPD013,Ayodhya SCV,Ayodhya,2026-06-07,Winger,13,13,Dispatched,Low,2026-06-21,Regular replenishment
+ORD1042,UPD013,Ayodhya SCV,Ayodhya,2026-07-01,Intra V30,24,0,Pending,Low,2026-07-15,Regular replenishment
+ORD1043,UPD020,Kanpur SCV Point,Kanpur,2026-06-14,Ace,9,9,Approved,Medium,2026-06-28,Regular replenishment
+ORD1044,UPD006,Gorakhpur Motors,Gorakhpur,2026-05-21,Intra V30,28,11,Pending,Low,2026-06-04,Regular replenishment
+ORD1045,UPD015,Mathura Motors,Mathura,2026-06-30,Intra V10,13,8,Pending,High,2026-07-14,Regular replenishment
+ORD1046,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-06-05,Yodha,19,19,Approved,High,2026-06-19,Regular replenishment
+ORD1047,UPD010,Bareilly Auto,Bareilly,2026-07-26,Yodha,12,12,Dispatched,Low,2026-08-09,Regular replenishment
+ORD1048,UPD017,Muzaffarnagar Hub,Muzaffarnagar,2026-08-09,Intra V10,21,21,Delivered,Medium,2026-08-23,Regular replenishment
+ORD1049,UPD006,Gorakhpur Motors,Gorakhpur,2026-06-15,Ace,21,21,Approved,Medium,2026-06-29,Regular replenishment
+ORD1050,UPD020,Kanpur SCV Point,Kanpur,2026-07-02,Intra V10,29,29,Approved,Medium,2026-07-16,Regular replenishment
+ORD1051,UPD016,Saharanpur Auto,Saharanpur,2026-08-25,Ace,21,21,Approved,Low,2026-09-08,Regular replenishment
+ORD1052,UPD018,Barabanki Motors,Barabanki,2026-06-25,Winger,14,2,Pending,High,2026-07-09,Regular replenishment
+ORD1053,UPD007,Meerut Transport,Meerut,2026-08-02,Intra V30,14,14,Delivered,Medium,2026-08-16,Regular replenishment
+ORD1054,UPD009,Ghaziabad Trucks,Ghaziabad,2026-07-17,Yodha,8,8,Dispatched,High,2026-07-31,Regular replenishment
+ORD1055,UPD019,Lucknow Commercials,Lucknow,2026-06-08,Winger,27,27,Approved,High,2026-06-22,Regular replenishment
+ORD1056,UPD015,Mathura Motors,Mathura,2026-07-09,Intra V10,8,8,Approved,High,2026-07-23,Regular replenishment
+ORD1057,UPD015,Mathura Motors,Mathura,2026-08-21,Intra V10,5,5,Delivered,Medium,2026-09-04,Regular replenishment
+ORD1058,UPD013,Ayodhya SCV,Ayodhya,2026-07-06,Ace,22,22,Delivered,Low,2026-07-20,Regular replenishment
+ORD1059,UPD002,Kanpur Motors,Kanpur,2026-08-07,Winger,23,23,Delivered,High,2026-08-21,Regular replenishment
+ORD1060,UPD007,Meerut Transport,Meerut,2026-06-08,Intra V10,15,15,Approved,Low,2026-06-22,Regular replenishment
+ORD1061,UPD020,Kanpur SCV Point,Kanpur,2026-08-14,Intra V10,10,10,Approved,High,2026-08-28,Regular replenishment
+ORD1062,UPD003,Agra SCV Hub,Agra,2026-06-26,Yodha,30,10,Pending,Low,2026-07-10,Regular replenishment
+ORD1063,UPD016,Saharanpur Auto,Saharanpur,2026-07-21,Yodha,19,19,Delivered,Low,2026-08-04,Regular replenishment
+ORD1064,UPD005,Prayagraj Vehicles,Prayagraj,2026-06-01,Winger,9,8,Pending,Medium,2026-06-15,Regular replenishment
+ORD1065,UPD018,Barabanki Motors,Barabanki,2026-06-07,Yodha,18,18,Approved,Low,2026-06-21,Regular replenishment
+ORD1066,UPD019,Lucknow Commercials,Lucknow,2026-06-15,Intra V10,11,11,Delivered,High,2026-06-29,Regular replenishment
+ORD1067,UPD016,Saharanpur Auto,Saharanpur,2026-06-03,Ace,25,25,Approved,High,2026-06-17,Regular replenishment
+ORD1068,UPD012,Aligarh Motors,Aligarh,2026-07-19,Winger,24,24,Approved,High,2026-08-02,Regular replenishment
+ORD1069,UPD003,Agra SCV Hub,Agra,2026-06-26,Ace,28,28,Approved,High,2026-07-10,Regular replenishment
+ORD1070,UPD013,Ayodhya SCV,Ayodhya,2026-07-17,Ace,21,21,Dispatched,High,2026-07-31,Regular replenishment
+ORD1071,UPD016,Saharanpur Auto,Saharanpur,2026-06-11,Winger,23,23,Delivered,Low,2026-06-25,Regular replenishment
+ORD1072,UPD020,Kanpur SCV Point,Kanpur,2026-06-14,Intra V10,22,22,Dispatched,Low,2026-06-28,Regular replenishment
+ORD1073,UPD008,Noida Commercials,Noida,2026-07-12,Winger,15,7,Partially Approved,Low,2026-07-26,Regular replenishment
+ORD1074,UPD002,Kanpur Motors,Kanpur,2026-08-04,Yodha,16,16,Delivered,High,2026-08-18,Regular replenishment
+ORD1075,UPD011,Moradabad Wheels,Moradabad,2026-08-12,Winger,26,26,Dispatched,High,2026-08-26,Regular replenishment
+ORD1076,UPD002,Kanpur Motors,Kanpur,2026-05-26,Intra V30,9,9,Dispatched,Medium,2026-06-09,Regular replenishment
+ORD1077,UPD014,Jhansi Vehicles,Jhansi,2026-06-05,Yodha,18,2,Pending,Medium,2026-06-19,Regular replenishment
+ORD1078,UPD012,Aligarh Motors,Aligarh,2026-08-19,Intra V30,8,8,Approved,Low,2026-09-02,Regular replenishment
+ORD1079,UPD010,Bareilly Auto,Bareilly,2026-06-29,Winger,5,5,Delivered,Medium,2026-07-13,Regular replenishment
+ORD1080,UPD003,Agra SCV Hub,Agra,2026-07-05,Intra V10,6,6,Approved,High,2026-07-19,Regular replenishment

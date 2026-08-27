@@ -1,0 +1,121 @@
+Dealer Code,Dealer Name,City,District,Month,Sales Units,Inventory,Pending Orders,Stock Coverage Days,Sales Growth %,Inventory Growth %,Demand Signal
+UPD001,Auto Wheels Lucknow,Lucknow,Lucknow,Mar-2026,203,275,30,40.6,11.7,7.3,High Demand
+UPD001,Auto Wheels Lucknow,Lucknow,Lucknow,Apr-2026,200,344,7,51.6,8.2,2.8,Medium Demand
+UPD001,Auto Wheels Lucknow,Lucknow,Lucknow,May-2026,210,135,35,19.3,-2.1,12.6,High Demand
+UPD001,Auto Wheels Lucknow,Lucknow,Lucknow,Jun-2026,86,245,29,85.5,-1.2,5.4,High Demand
+UPD001,Auto Wheels Lucknow,Lucknow,Lucknow,Jul-2026,73,417,28,171.4,16.7,1.4,High Demand
+UPD001,Auto Wheels Lucknow,Lucknow,Lucknow,Aug-2026,204,416,5,61.2,14.6,4.4,Medium Demand
+UPD002,Kanpur Motors,Kanpur,Kanpur Nagar,Mar-2026,89,296,10,99.8,0.5,2.2,Stable
+UPD002,Kanpur Motors,Kanpur,Kanpur Nagar,Apr-2026,71,332,8,140.3,4.5,9.6,Stable
+UPD002,Kanpur Motors,Kanpur,Kanpur Nagar,May-2026,149,340,10,68.5,3.6,-1.4,Stable
+UPD002,Kanpur Motors,Kanpur,Kanpur Nagar,Jun-2026,109,303,11,83.4,16.7,0.4,High Demand
+UPD002,Kanpur Motors,Kanpur,Kanpur Nagar,Jul-2026,207,377,23,54.6,8.3,10.4,Medium Demand
+UPD002,Kanpur Motors,Kanpur,Kanpur Nagar,Aug-2026,145,160,30,33.1,14.1,13.3,High Demand
+UPD003,Agra SCV Hub,Agra,Agra,Mar-2026,70,382,11,163.7,7.0,13.8,Medium Demand
+UPD003,Agra SCV Hub,Agra,Agra,Apr-2026,201,340,24,50.7,-3.9,8.0,Medium Demand
+UPD003,Agra SCV Hub,Agra,Agra,May-2026,109,260,12,71.6,18.0,13.6,High Demand
+UPD003,Agra SCV Hub,Agra,Agra,Jun-2026,203,221,27,32.7,8.9,4.0,High Demand
+UPD003,Agra SCV Hub,Agra,Agra,Jul-2026,72,169,11,70.4,10.2,7.8,Medium Demand
+UPD003,Agra SCV Hub,Agra,Agra,Aug-2026,118,327,27,83.1,-1.9,-2.9,High Demand
+UPD004,Varanasi Autos,Varanasi,Varanasi,Mar-2026,84,320,21,114.3,-4.6,9.7,Medium Demand
+UPD004,Varanasi Autos,Varanasi,Varanasi,Apr-2026,194,366,33,56.6,13.9,12.2,High Demand
+UPD004,Varanasi Autos,Varanasi,Varanasi,May-2026,84,389,7,138.9,8.6,11.0,Medium Demand
+UPD004,Varanasi Autos,Varanasi,Varanasi,Jun-2026,161,290,27,54.0,14.9,14.2,High Demand
+UPD004,Varanasi Autos,Varanasi,Varanasi,Jul-2026,142,354,14,74.8,-1.6,3.3,Medium Demand
+UPD004,Varanasi Autos,Varanasi,Varanasi,Aug-2026,84,218,19,77.9,21.0,10.5,High Demand
+UPD005,Prayagraj Vehicles,Prayagraj,Prayagraj,Mar-2026,167,156,15,28.0,14.2,0.8,Medium Demand
+UPD005,Prayagraj Vehicles,Prayagraj,Prayagraj,Apr-2026,104,366,22,105.6,11.6,-0.9,Medium Demand
+UPD005,Prayagraj Vehicles,Prayagraj,Prayagraj,May-2026,120,263,34,65.8,0.1,7.6,High Demand
+UPD005,Prayagraj Vehicles,Prayagraj,Prayagraj,Jun-2026,205,401,24,58.7,21.3,0.8,High Demand
+UPD005,Prayagraj Vehicles,Prayagraj,Prayagraj,Jul-2026,99,280,5,84.8,12.4,2.4,Medium Demand
+UPD005,Prayagraj Vehicles,Prayagraj,Prayagraj,Aug-2026,129,290,18,67.4,-3.9,6.9,Medium Demand
+UPD006,Gorakhpur Motors,Gorakhpur,Gorakhpur,Mar-2026,184,240,30,39.1,12.9,5.3,High Demand
+UPD006,Gorakhpur Motors,Gorakhpur,Gorakhpur,Apr-2026,160,138,28,25.9,8.0,2.1,High Demand
+UPD006,Gorakhpur Motors,Gorakhpur,Gorakhpur,May-2026,74,290,8,117.6,9.8,7.3,Medium Demand
+UPD006,Gorakhpur Motors,Gorakhpur,Gorakhpur,Jun-2026,150,275,20,55.0,15.6,12.1,High Demand
+UPD006,Gorakhpur Motors,Gorakhpur,Gorakhpur,Jul-2026,105,128,34,36.6,13.6,6.2,High Demand
+UPD006,Gorakhpur Motors,Gorakhpur,Gorakhpur,Aug-2026,167,367,32,65.9,-1.6,10.7,High Demand
+UPD007,Meerut Transport,Meerut,Meerut,Mar-2026,128,396,24,92.8,-2.5,11.8,Medium Demand
+UPD007,Meerut Transport,Meerut,Meerut,Apr-2026,73,404,31,166.0,5.0,14.0,High Demand
+UPD007,Meerut Transport,Meerut,Meerut,May-2026,82,316,32,115.6,12.1,7.1,High Demand
+UPD007,Meerut Transport,Meerut,Meerut,Jun-2026,136,339,9,74.8,3.1,3.7,Stable
+UPD007,Meerut Transport,Meerut,Meerut,Jul-2026,204,264,13,38.8,6.1,4.5,Medium Demand
+UPD007,Meerut Transport,Meerut,Meerut,Aug-2026,210,345,12,49.3,6.6,10.6,Medium Demand
+UPD008,Noida Commercials,Noida,Gautam Buddha Nagar,Mar-2026,151,253,14,50.3,14.9,-2.6,Medium Demand
+UPD008,Noida Commercials,Noida,Gautam Buddha Nagar,Apr-2026,172,362,14,63.1,19.3,2.0,High Demand
+UPD008,Noida Commercials,Noida,Gautam Buddha Nagar,May-2026,94,246,22,78.5,-4.2,7.9,Medium Demand
+UPD008,Noida Commercials,Noida,Gautam Buddha Nagar,Jun-2026,141,178,15,37.9,-2.7,-0.7,Medium Demand
+UPD008,Noida Commercials,Noida,Gautam Buddha Nagar,Jul-2026,75,219,16,87.6,6.0,1.8,Medium Demand
+UPD008,Noida Commercials,Noida,Gautam Buddha Nagar,Aug-2026,180,190,29,31.7,19.6,1.3,High Demand
+UPD009,Ghaziabad Trucks,Ghaziabad,Ghaziabad,Mar-2026,105,347,24,99.1,-3.2,2.2,Medium Demand
+UPD009,Ghaziabad Trucks,Ghaziabad,Ghaziabad,Apr-2026,155,267,7,51.7,19.3,8.6,High Demand
+UPD009,Ghaziabad Trucks,Ghaziabad,Ghaziabad,May-2026,140,156,20,33.4,-2.3,12.5,Medium Demand
+UPD009,Ghaziabad Trucks,Ghaziabad,Ghaziabad,Jun-2026,116,395,25,102.2,-3.9,4.2,Medium Demand
+UPD009,Ghaziabad Trucks,Ghaziabad,Ghaziabad,Jul-2026,152,213,27,42.0,15.5,10.1,High Demand
+UPD009,Ghaziabad Trucks,Ghaziabad,Ghaziabad,Aug-2026,199,389,7,58.6,4.2,2.7,Stable
+UPD010,Bareilly Auto,Bareilly,Bareilly,Mar-2026,161,280,25,52.2,16.6,5.7,High Demand
+UPD010,Bareilly Auto,Bareilly,Bareilly,Apr-2026,86,283,22,98.7,3.4,7.1,Medium Demand
+UPD010,Bareilly Auto,Bareilly,Bareilly,May-2026,125,307,11,73.7,11.3,5.7,Medium Demand
+UPD010,Bareilly Auto,Bareilly,Bareilly,Jun-2026,200,371,15,55.6,8.0,3.4,Medium Demand
+UPD010,Bareilly Auto,Bareilly,Bareilly,Jul-2026,83,360,26,130.1,-1.9,-0.6,High Demand
+UPD010,Bareilly Auto,Bareilly,Bareilly,Aug-2026,104,258,21,74.4,4.1,9.2,Medium Demand
+UPD011,Moradabad Wheels,Moradabad,Moradabad,Mar-2026,155,271,16,52.5,11.9,13.2,Medium Demand
+UPD011,Moradabad Wheels,Moradabad,Moradabad,Apr-2026,77,164,19,63.9,18.0,9.4,High Demand
+UPD011,Moradabad Wheels,Moradabad,Moradabad,May-2026,93,268,7,86.5,-0.8,0.7,Stable
+UPD011,Moradabad Wheels,Moradabad,Moradabad,Jun-2026,134,271,33,60.7,8.1,-2.9,High Demand
+UPD011,Moradabad Wheels,Moradabad,Moradabad,Jul-2026,88,308,32,105.0,10.1,6.5,High Demand
+UPD011,Moradabad Wheels,Moradabad,Moradabad,Aug-2026,74,284,28,115.1,17.6,13.1,High Demand
+UPD012,Aligarh Motors,Aligarh,Aligarh,Mar-2026,93,328,26,105.8,1.6,-0.5,High Demand
+UPD012,Aligarh Motors,Aligarh,Aligarh,Apr-2026,177,373,22,63.2,2.1,-1.3,Medium Demand
+UPD012,Aligarh Motors,Aligarh,Aligarh,May-2026,72,266,22,110.8,19.9,-1.2,High Demand
+UPD012,Aligarh Motors,Aligarh,Aligarh,Jun-2026,100,392,29,117.6,-4.1,0.1,High Demand
+UPD012,Aligarh Motors,Aligarh,Aligarh,Jul-2026,79,402,20,152.7,0.3,10.0,Medium Demand
+UPD012,Aligarh Motors,Aligarh,Aligarh,Aug-2026,88,215,24,73.3,18.6,13.2,High Demand
+UPD013,Ayodhya SCV,Ayodhya,Ayodhya,Mar-2026,188,184,12,29.4,11.3,0.2,Medium Demand
+UPD013,Ayodhya SCV,Ayodhya,Ayodhya,Apr-2026,108,404,25,112.2,10.4,4.4,Medium Demand
+UPD013,Ayodhya SCV,Ayodhya,Ayodhya,May-2026,146,364,20,74.8,18.6,-2.2,High Demand
+UPD013,Ayodhya SCV,Ayodhya,Ayodhya,Jun-2026,95,409,30,129.2,1.3,7.2,High Demand
+UPD013,Ayodhya SCV,Ayodhya,Ayodhya,Jul-2026,103,391,35,113.9,7.0,1.5,High Demand
+UPD013,Ayodhya SCV,Ayodhya,Ayodhya,Aug-2026,96,121,35,37.8,17.4,3.1,High Demand
+UPD014,Jhansi Vehicles,Jhansi,Jhansi,Mar-2026,197,239,12,36.4,10.6,9.3,Medium Demand
+UPD014,Jhansi Vehicles,Jhansi,Jhansi,Apr-2026,140,206,24,44.1,7.9,-2.1,Medium Demand
+UPD014,Jhansi Vehicles,Jhansi,Jhansi,May-2026,122,148,20,36.4,9.8,5.5,Medium Demand
+UPD014,Jhansi Vehicles,Jhansi,Jhansi,Jun-2026,68,338,15,149.1,7.1,12.4,Medium Demand
+UPD014,Jhansi Vehicles,Jhansi,Jhansi,Jul-2026,141,303,32,64.5,0.1,3.0,High Demand
+UPD014,Jhansi Vehicles,Jhansi,Jhansi,Aug-2026,91,394,22,129.9,1.2,6.9,Medium Demand
+UPD015,Mathura Motors,Mathura,Mathura,Mar-2026,117,225,19,57.7,12.0,8.2,Medium Demand
+UPD015,Mathura Motors,Mathura,Mathura,Apr-2026,179,164,27,27.5,9.1,13.1,High Demand
+UPD015,Mathura Motors,Mathura,Mathura,May-2026,68,329,13,145.1,-3.3,7.2,Medium Demand
+UPD015,Mathura Motors,Mathura,Mathura,Jun-2026,83,299,22,108.1,17.1,10.1,High Demand
+UPD015,Mathura Motors,Mathura,Mathura,Jul-2026,162,179,20,33.1,15.5,3.6,High Demand
+UPD015,Mathura Motors,Mathura,Mathura,Aug-2026,200,230,16,34.5,9.6,5.2,Medium Demand
+UPD016,Saharanpur Auto,Saharanpur,Saharanpur,Mar-2026,155,412,32,79.7,-2.4,2.4,High Demand
+UPD016,Saharanpur Auto,Saharanpur,Saharanpur,Apr-2026,145,314,10,65.0,16.6,-1.6,High Demand
+UPD016,Saharanpur Auto,Saharanpur,Saharanpur,May-2026,112,355,23,95.1,14.4,7.8,Medium Demand
+UPD016,Saharanpur Auto,Saharanpur,Saharanpur,Jun-2026,145,365,13,75.5,15.9,1.3,High Demand
+UPD016,Saharanpur Auto,Saharanpur,Saharanpur,Jul-2026,151,348,32,69.1,-1.0,-1.9,High Demand
+UPD016,Saharanpur Auto,Saharanpur,Saharanpur,Aug-2026,100,348,32,104.4,-3.8,11.9,High Demand
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Muzaffarnagar,Mar-2026,86,275,32,95.9,-4.2,10.4,High Demand
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Muzaffarnagar,Apr-2026,160,153,22,28.7,16.4,-1.8,High Demand
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Muzaffarnagar,May-2026,136,179,27,39.5,6.2,5.4,High Demand
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Muzaffarnagar,Jun-2026,161,176,33,32.8,3.1,13.3,High Demand
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Muzaffarnagar,Jul-2026,158,184,10,34.9,1.7,11.8,Stable
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Muzaffarnagar,Aug-2026,92,363,27,118.4,19.3,1.6,High Demand
+UPD018,Barabanki Motors,Barabanki,Barabanki,Mar-2026,192,377,32,58.9,9.5,3.8,High Demand
+UPD018,Barabanki Motors,Barabanki,Barabanki,Apr-2026,95,157,13,49.6,7.7,15.0,Medium Demand
+UPD018,Barabanki Motors,Barabanki,Barabanki,May-2026,159,154,17,29.1,14.9,10.3,Medium Demand
+UPD018,Barabanki Motors,Barabanki,Barabanki,Jun-2026,178,316,9,53.3,8.0,-2.9,Medium Demand
+UPD018,Barabanki Motors,Barabanki,Barabanki,Jul-2026,150,347,13,69.4,19.0,7.3,High Demand
+UPD018,Barabanki Motors,Barabanki,Barabanki,Aug-2026,159,282,15,53.2,-1.9,-1.0,Medium Demand
+UPD019,Lucknow Commercials,Lucknow,Lucknow,Mar-2026,178,419,17,70.6,6.6,2.2,Medium Demand
+UPD019,Lucknow Commercials,Lucknow,Lucknow,Apr-2026,134,347,35,77.7,6.4,9.1,High Demand
+UPD019,Lucknow Commercials,Lucknow,Lucknow,May-2026,83,355,18,128.3,8.7,2.4,Medium Demand
+UPD019,Lucknow Commercials,Lucknow,Lucknow,Jun-2026,88,299,18,101.9,21.5,6.7,High Demand
+UPD019,Lucknow Commercials,Lucknow,Lucknow,Jul-2026,74,135,31,54.7,6.7,3.8,High Demand
+UPD019,Lucknow Commercials,Lucknow,Lucknow,Aug-2026,94,175,34,55.9,0.8,9.4,High Demand
+UPD020,Kanpur SCV Point,Kanpur,Kanpur Nagar,Mar-2026,93,244,24,78.7,4.0,7.1,Medium Demand
+UPD020,Kanpur SCV Point,Kanpur,Kanpur Nagar,Apr-2026,208,162,18,23.4,14.5,14.3,Medium Demand
+UPD020,Kanpur SCV Point,Kanpur,Kanpur Nagar,May-2026,111,157,32,42.4,19.9,6.6,High Demand
+UPD020,Kanpur SCV Point,Kanpur,Kanpur Nagar,Jun-2026,177,228,12,38.6,17.2,11.5,High Demand
+UPD020,Kanpur SCV Point,Kanpur,Kanpur Nagar,Jul-2026,133,124,8,28.0,18.3,2.2,High Demand
+UPD020,Kanpur SCV Point,Kanpur,Kanpur Nagar,Aug-2026,129,281,16,65.3,3.1,-1.4,Medium Demand

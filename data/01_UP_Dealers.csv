@@ -1,0 +1,21 @@
+Dealer Code,Dealer Name,City,District,Primary SCV,Total Inventory,Monthly Sales Units,Pending Orders,Open Tickets,Dealer Status
+UPD001,Auto Wheels Lucknow,Lucknow,Lucknow,Ace,45,120,15,2,Active
+UPD002,Kanpur Motors,Kanpur,Kanpur Nagar,Intra V30,50,135,10,1,Active
+UPD003,Agra SCV Hub,Agra,Agra,Yodha,30,85,25,3,Active
+UPD004,Varanasi Autos,Varanasi,Varanasi,Winger,20,60,5,0,Active
+UPD005,Prayagraj Vehicles,Prayagraj,Prayagraj,Intra V10,40,95,12,1,Active
+UPD006,Gorakhpur Motors,Gorakhpur,Gorakhpur,Ace,35,110,8,2,Active
+UPD007,Meerut Transport,Meerut,Meerut,Yodha,25,75,20,1,Active
+UPD008,Noida Commercials,Noida,Gautam Buddha Nagar,Intra V30,60,150,30,4,Active
+UPD009,Ghaziabad Trucks,Ghaziabad,Ghaziabad,Ace,55,140,18,2,Active
+UPD010,Bareilly Auto,Bareilly,Bareilly,Winger,15,45,5,0,Active
+UPD011,Moradabad Wheels,Moradabad,Moradabad,Intra V10,28,80,10,1,Active
+UPD012,Aligarh Motors,Aligarh,Aligarh,Ace,32,90,12,1,Active
+UPD013,Ayodhya SCV,Ayodhya,Ayodhya,Intra V30,22,65,8,0,Active
+UPD014,Jhansi Vehicles,Jhansi,Jhansi,Yodha,18,55,6,0,Active
+UPD015,Mathura Motors,Mathura,Mathura,Ace,25,70,9,1,Active
+UPD016,Saharanpur Auto,Saharanpur,Saharanpur,Intra V10,30,85,15,2,Active
+UPD017,Muzaffarnagar Hub,Muzaffarnagar,Muzaffarnagar,Yodha,20,60,10,1,Active
+UPD018,Barabanki Motors,Barabanki,Barabanki,Ace,15,50,5,0,Active
+UPD019,Lucknow Commercials,Lucknow,Lucknow,Intra V30,48,130,22,3,Active
+UPD020,Kanpur SCV Point,Kanpur,Kanpur Nagar,Winger,25,75,8,1,Active
